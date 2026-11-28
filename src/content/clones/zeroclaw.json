@@ -4,7 +4,7 @@
   "language": "Rust",
   "vibe_summary": "A single-binary Rust agent runtime that positions itself as the lean, self-owned alternative to OpenClaw — any OS, any LLM provider, 30+ channels. Its vibe is maximalist configurability with minimalist footprint: you own the agent, the data, and the machine.",
   "health_status": "healthy",
-  "github_stars": 33642,
+  "github_stars": 33643,
   "metrics": {
     "boot_time_ms": 8,
     "memory_mb": 1.5,
@@ -52,8 +52,8 @@
   "multi_user": null,
   "plugin_ecosystem": "emerging",
   "license_type": "Apache-2.0",
-  "last_commit_at": "2026-11-26T23:58:55Z",
-  "contributors_count": 495,
+  "last_commit_at": "2026-11-28T12:10:58Z",
+  "contributors_count": 496,
   "open_issues_count": 1290,
   "release_cadence_days": 18,
   "operational_risk": "medium",
@@ -260,5 +260,5 @@
     "date": "2026-11-12T02:02:49Z",
     "url": "https://github.com/zeroclaw-labs/zeroclaw/releases/tag/v0.9.0"
   },
-  "last_updated": "2026-11-28T05:16:53.453Z"
+  "last_updated": "2026-11-28T19:27:07.083Z"
 }
