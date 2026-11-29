@@ -4,7 +4,7 @@
   "language": "Python",
   "vibe_summary": "An ultra-lightweight (~4,000-line) Python rewrite of OpenClaw that packs WebUI, memory, MCP, multi-agent delegation, and automation into a readable core. It's one of the most actively iterated OpenClaw alternatives with a huge star count and frequent releases.",
   "health_status": "healthy",
-  "github_stars": 50427,
+  "github_stars": 50440,
   "metrics": {
     "boot_time_ms": 8,
     "memory_mb": 1.5,
@@ -51,7 +51,7 @@
   "license_type": "MIT",
   "last_commit_at": "2026-11-28T20:05:17Z",
   "contributors_count": 503,
-  "open_issues_count": 867,
+  "open_issues_count": 872,
   "release_cadence_days": 24,
   "operational_risk": "medium",
   "model_support": {
@@ -215,5 +215,5 @@
     "date": "2026-11-21T13:21:17Z",
     "url": "https://github.com/HKUDS/nanobot/releases/tag/v0.4.2"
   },
-  "last_updated": "2026-11-29T04:17:10.200Z"
+  "last_updated": "2026-11-29T19:49:22.914Z"
 }
