@@ -156,8 +156,8 @@
     "default_model_last_touched": "2026-02-21T14:14:59Z",
     "default_model_released_at": "2026-02-24",
     "default_model_date_source": "catalogue",
-    "files_examined": 34,
-    "detected_at": "2026-11-27T13:20:08.883Z",
+    "files_examined": 35,
+    "detected_at": "2026-11-29T12:48:48.880Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
