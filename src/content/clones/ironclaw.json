@@ -243,10 +243,10 @@
       }
     ],
     "default_model_last_touched": "2026-08-27T00:14:28Z",
-    "default_model_released_at": "2025-06-17",
-    "default_model_date_source": "catalogue",
+    "default_model_released_at": null,
+    "default_model_date_source": null,
     "files_examined": 143,
-    "detected_at": "2026-11-29T12:50:20.197Z",
+    "detected_at": "2026-12-01T22:04:38.930Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [

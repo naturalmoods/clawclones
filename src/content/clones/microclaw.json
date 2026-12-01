@@ -57,104 +57,78 @@
   "model_support": {
     "providers": [
       "anthropic",
-      "deepseek",
-      "ollama",
       "openai",
       "openai-compatible"
     ],
-    "provider_count": 3,
-    "local_capable": true,
+    "provider_count": 2,
+    "local_capable": false,
     "aggregator_capable": false,
     "byo_endpoint": true,
     "provider_lock": null,
     "default_model": {
-      "model": "claude-sonnet-4-5-20250929",
+      "model": "claude-haiku-4-5",
       "provider": "anthropic",
       "path": "microclaw.config.example.yaml",
-      "line": "#   - model: \"claude-sonnet-4-5-20250929\"",
+      "line": "#   # model: claude-haiku-4-5      # default: aux_models.reflector, then the main model",
       "strength": "strong"
     },
     "default_models": [
       {
-        "model": "claude-sonnet-4-5-20250929",
+        "model": "claude-haiku-4-5",
         "provider": "anthropic",
         "path": "microclaw.config.example.yaml",
-        "line": "#   - model: \"claude-sonnet-4-5-20250929\"",
+        "line": "#   # model: claude-haiku-4-5      # default: aux_models.reflector, then the main model",
         "strength": "strong"
       },
       {
-        "model": "claude-sonnet-4-6",
-        "provider": "anthropic",
-        "path": "crates/microclaw-code-core/src/settings.rs",
-        "line": "#   model: claude-sonnet-4-6",
+        "model": "deepseek-chat",
+        "provider": "deepseek",
+        "path": "microclaw.config.example.yaml",
+        "line": "#     model: \"deepseek-chat\"",
+        "strength": "strong"
+      },
+      {
+        "model": "deepseek-reasoner",
+        "provider": "deepseek",
+        "path": "src/provider_matrix.rs",
+        "line": "model: Some(\"deepseek-reasoner\"),",
         "strength": "weak"
       },
       {
         "model": "gpt-5.2",
         "provider": "openai",
-        "path": "crates/microclaw-engine/src/llm/mod.rs",
+        "path": "crates/microclaw/src/engine/llm/mod.rs",
         "line": "config.model = \"gpt-5.2\".into();",
         "strength": "weak"
       },
       {
         "model": "gemini-2.5-flash",
         "provider": "google",
-        "path": "crates/microclaw-engine/src/llm/openai.rs",
+        "path": "crates/microclaw/src/engine/llm/openai.rs",
         "line": "let mut body = json!({\"model\":\"gemini-2.5-flash\",\"messages\":[]});",
         "strength": "weak"
       },
       {
         "model": "qwen-plus",
         "provider": "qwen",
-        "path": "crates/microclaw-engine/src/llm/openai.rs",
+        "path": "crates/microclaw/src/engine/llm/openai.rs",
         "line": "let mut body = json!({\"model\":\"qwen-plus\",\"messages\":[]});",
-        "strength": "weak"
-      },
-      {
-        "model": "MiniMax-M2.5",
-        "provider": "minimax",
-        "path": "crates/microclaw-engine/src/llm/openai.rs",
-        "line": "let mut body = json!({\"model\":\"MiniMax-M2.5\",\"messages\":[]});",
         "strength": "weak"
       }
     ],
-    "default_model_ambiguous": false,
+    "default_model_ambiguous": true,
     "evidence": [
       {
         "kind": "adapter_file",
         "value": "anthropic.rs",
-        "path": "crates/microclaw-engine/src/llm/anthropic.rs",
-        "strength": "strong"
-      },
-      {
-        "kind": "env_key",
-        "value": "ANTHROPIC_API_KEY",
-        "path": "crates/microclaw-code-core/src/settings.rs",
-        "strength": "strong"
-      },
-      {
-        "kind": "env_key",
-        "value": "DEEPSEEK_API_KEY",
-        "path": "crates/microclaw-code-core/src/settings.rs",
+        "path": "crates/microclaw/src/engine/llm/anthropic.rs",
         "strength": "strong"
       },
       {
         "kind": "endpoint",
-        "value": "api.deepseek.com",
-        "path": "crates/microclaw-code-core/src/settings.rs",
+        "value": "api.anthropic.com",
+        "path": "crates/microclaw/src/engine/llm/anthropic.rs",
         "strength": "strong"
-      },
-      {
-        "kind": "endpoint",
-        "value": "11434",
-        "path": "crates/microclaw-code-core/src/settings.rs",
-        "strength": "strong"
-      },
-      {
-        "kind": "endpoint",
-        "value": "11434",
-        "path": "crates/microclaw-engine/src/llm/openai.rs",
-        "strength": "weak"
       },
       {
         "kind": "env_key",
@@ -177,15 +151,15 @@
       {
         "kind": "env_key",
         "value": "configurable base URL",
-        "path": "web/src/lib/config-model.ts",
+        "path": "web/src/config/model.ts",
         "strength": "strong"
       }
     ],
-    "default_model_last_touched": "2026-11-09T22:14:47Z",
-    "default_model_released_at": "2025-09-29",
-    "default_model_date_source": "model_id",
-    "files_examined": 36,
-    "detected_at": "2026-11-29T12:49:35.396Z",
+    "default_model_last_touched": "2026-12-01T16:50:22Z",
+    "default_model_released_at": "2025-10-15",
+    "default_model_date_source": "catalogue",
+    "files_examined": 32,
+    "detected_at": "2026-12-01T22:04:16.537Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
