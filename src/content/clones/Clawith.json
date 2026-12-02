@@ -4,7 +4,7 @@
   "language": "Python",
   "vibe_summary": "Clawith positions itself as 'OpenClaw for Teams' — a multi-agent collaboration platform where each agent gets persistent identity, long-term memory, and its own workspace. Its 'Aware' autonomous consciousness system lets agents proactively perceive, decide, and act rather than waiting for commands.",
   "health_status": "healthy",
-  "github_stars": 4197,
+  "github_stars": 4199,
   "metrics": {
     "boot_time_ms": 220,
     "memory_mb": 85,
@@ -48,10 +48,10 @@
   "multi_user": true,
   "plugin_ecosystem": "emerging",
   "license_type": "Apache-2.0",
-  "last_commit_at": "2026-08-25T12:05:07Z",
-  "contributors_count": 44,
-  "open_issues_count": 263,
-  "release_cadence_days": 9,
+  "last_commit_at": "2026-12-02T09:48:52Z",
+  "contributors_count": 47,
+  "open_issues_count": 264,
+  "release_cadence_days": 20,
   "operational_risk": "medium",
   "model_support": {
     "providers": [
@@ -131,9 +131,9 @@
   },
   "overview_markdown": "Clawith is an open-source multi-agent collaboration platform built in Python and licensed under Apache-2.0, self-described as 'OpenClaw for Teams.' Where OpenClaw focuses on a single personal assistant running locally, Clawith gives every agent a persistent identity, long-term memory, and its own workspace, then orchestrates them as a crew that collaborates with each other and with human users.\n\nIts standout architectural feature is **Aware**, an adaptive autonomous consciousness system: agents maintain structured working memory via Focus Items with status markers, bind triggers to focus items, and proactively perceive, decide, and act instead of passively awaiting commands. Recent commits show a disciplined engineering culture — a quality tooling harness (Pyright, ESLint, Prettier baselines), an Architecture Guard, sandbox block-warning handling, and a Tool Ledger with fail-closed integrity checks for executable artifacts.\n\nThe project offers both a self-hosted open-source edition and a hosted Clawith Cloud production service, plus a shared live demo. With ~4.2k stars and frequent releases (v1.11.4-fix.1), it is actively maintained, though its community footprint outside GitHub remains thin compared to OpenClaw's massive ecosystem.",
   "latest_release": {
-    "version": "v1.11.4-fix.1",
-    "date": "2026-08-24T12:11:06Z",
-    "url": "https://github.com/dataelement/Clawith/releases/tag/v1.11.4-fix.1"
+    "version": "v1.12.0",
+    "date": "2026-12-02T09:51:06Z",
+    "url": "https://github.com/dataelement/Clawith/releases/tag/v1.12.0"
   },
-  "last_updated": "2026-12-01T12:41:03.595Z"
+  "last_updated": "2026-12-02T09:57:35.523Z"
 }

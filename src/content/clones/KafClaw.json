@@ -48,9 +48,9 @@
   "multi_user": true,
   "plugin_ecosystem": "emerging",
   "license_type": "Apache-2.0",
-  "last_commit_at": "2026-11-29T13:14:03Z",
+  "last_commit_at": "2026-12-01T15:00:16Z",
   "contributors_count": 5,
-  "open_issues_count": 2,
+  "open_issues_count": 6,
   "release_cadence_days": 41,
   "operational_risk": "medium",
   "model_support": {
@@ -188,5 +188,5 @@
     "date": "2026-10-22T08:14:58Z",
     "url": "https://github.com/KafClaw/KafClaw/releases/tag/v1.0.3"
   },
-  "last_updated": "2026-12-01T12:41:07.756Z"
+  "last_updated": "2026-12-02T09:57:39.188Z"
 }
