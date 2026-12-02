@@ -54,7 +54,7 @@
   "license_type": "Apache-2.0",
   "last_commit_at": "2026-12-02T07:35:58Z",
   "contributors_count": 506,
-  "open_issues_count": 1254,
+  "open_issues_count": 1277,
   "release_cadence_days": 18,
   "operational_risk": "medium",
   "model_support": {
@@ -260,5 +260,5 @@
     "date": "2026-11-12T02:02:49Z",
     "url": "https://github.com/zeroclaw-labs/zeroclaw/releases/tag/v0.9.0"
   },
-  "last_updated": "2026-12-02T09:58:09.142Z"
+  "last_updated": "2026-12-02T18:52:23.165Z"
 }
