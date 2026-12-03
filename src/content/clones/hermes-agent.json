@@ -4,7 +4,7 @@
   "language": "Python",
   "vibe_summary": "A self-improving personal AI agent from Nous Research with a built-in learning loop that creates and refines skills from experience. It runs anywhere from a $5 VPS to serverless, with a polished TUI and multi-platform messaging gateway.",
   "health_status": "healthy",
-  "github_stars": 267751,
+  "github_stars": 267974,
   "metrics": {
     "boot_time_ms": 250,
     "memory_mb": 90,
@@ -49,9 +49,9 @@
   "multi_user": true,
   "plugin_ecosystem": "strong",
   "license_type": "MIT",
-  "last_commit_at": "2026-11-30T07:19:54Z",
-  "contributors_count": 7082,
-  "open_issues_count": 54036,
+  "last_commit_at": "2026-12-03T08:17:55Z",
+  "contributors_count": 7103,
+  "open_issues_count": 54199,
   "release_cadence_days": 1,
   "operational_risk": "medium",
   "model_support": {
@@ -320,5 +320,5 @@
     "date": "2026-12-02T05:35:59Z",
     "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6"
   },
-  "last_updated": "2026-12-02T18:52:01.115Z"
+  "last_updated": "2026-12-03T14:19:27.285Z"
 }
