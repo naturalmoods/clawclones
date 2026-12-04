@@ -60,11 +60,13 @@
       "google",
       "litellm",
       "moonshot",
+      "ollama",
       "openai",
-      "openai-compatible"
+      "openai-compatible",
+      "together"
     ],
-    "provider_count": 4,
-    "local_capable": false,
+    "provider_count": 5,
+    "local_capable": true,
     "aggregator_capable": true,
     "byo_endpoint": true,
     "provider_lock": null,
@@ -121,6 +123,12 @@
         "strength": "weak"
       },
       {
+        "kind": "endpoint",
+        "value": "11434",
+        "path": "lib/chat/components/settings-chat-page.jsx",
+        "strength": "strong"
+      },
+      {
         "kind": "dependency",
         "value": "openai",
         "path": "package.json",
@@ -141,15 +149,21 @@
       {
         "kind": "prose",
         "value": "openai-compatible",
-        "path": "lib/ai/helper-llm.js",
+        "path": "lib/chat/components/settings-chat-page.jsx",
+        "strength": "strong"
+      },
+      {
+        "kind": "endpoint",
+        "value": "api.together.xyz",
+        "path": "lib/chat/components/settings-chat-page.jsx",
         "strength": "strong"
       }
     ],
     "default_model_last_touched": null,
     "default_model_released_at": null,
     "default_model_date_source": null,
-    "files_examined": 62,
-    "detected_at": "2026-12-01T22:07:12.050Z",
+    "files_examined": 63,
+    "detected_at": "2026-12-04T05:00:46.760Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [

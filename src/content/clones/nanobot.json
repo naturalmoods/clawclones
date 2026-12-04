@@ -84,13 +84,6 @@
         "strength": "strong"
       },
       {
-        "model": "claude-sonnet-4-6",
-        "provider": "anthropic",
-        "path": "nanobot/providers/anthropic_provider.py",
-        "line": "default_model: str = \"claude-sonnet-4-6\",",
-        "strength": "strong"
-      },
-      {
         "model": "gpt-5.4",
         "provider": "openai",
         "path": "webui/src/dev/gallery/settings.tsx",
@@ -112,7 +105,7 @@
         "strength": "weak"
       }
     ],
-    "default_model_ambiguous": true,
+    "default_model_ambiguous": false,
     "evidence": [
       {
         "kind": "dependency",
@@ -187,11 +180,11 @@
         "strength": "strong"
       }
     ],
-    "default_model_last_touched": "2026-10-30T05:07:03Z",
+    "default_model_last_touched": "2026-12-03T05:40:47Z",
     "default_model_released_at": "2026-04-16",
     "default_model_date_source": "catalogue",
     "files_examined": 94,
-    "detected_at": "2026-12-01T22:03:35.370Z",
+    "detected_at": "2026-12-04T04:55:04.612Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
