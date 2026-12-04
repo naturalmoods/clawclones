@@ -4,7 +4,7 @@
   "language": "TypeScript",
   "vibe_summary": "The canonical open-source personal AI assistant that runs on your own hardware and meets you in 20+ chat channels. Massive community, relentless release cadence, and a privacy-first 'your state stays on your devices' architecture.",
   "health_status": "healthy",
-  "github_stars": 395638,
+  "github_stars": 395642,
   "metrics": {
     "boot_time_ms": 250,
     "memory_mb": 90,
@@ -50,9 +50,9 @@
   "multi_user": true,
   "plugin_ecosystem": "strong",
   "license_type": "MIT",
-  "last_commit_at": "2026-12-04T11:50:31Z",
+  "last_commit_at": "2026-12-04T20:08:39Z",
   "contributors_count": 3875,
-  "open_issues_count": 9781,
+  "open_issues_count": 9849,
   "release_cadence_days": 1,
   "operational_risk": "medium",
   "model_support": {
@@ -261,5 +261,5 @@
     "date": "2026-12-03T20:44:28Z",
     "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.2"
   },
-  "last_updated": "2026-12-04T11:52:10.960Z"
+  "last_updated": "2026-12-04T20:12:38.597Z"
 }

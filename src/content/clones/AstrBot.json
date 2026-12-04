@@ -4,7 +4,7 @@
   "language": "Python",
   "vibe_summary": "A massively popular Python-based AI agent framework that bridges dozens of IM platforms (QQ, WeChat, Telegram, Discord) with LLMs and a rich plugin ecosystem. It positions itself explicitly as an OpenClaw alternative with a polished web dashboard and one-click deployment.",
   "health_status": "healthy",
-  "github_stars": 47939,
+  "github_stars": 47951,
   "metrics": {
     "boot_time_ms": 250,
     "memory_mb": 180,
@@ -49,9 +49,9 @@
   "multi_user": true,
   "plugin_ecosystem": "strong",
   "license_type": "AGPL-3.0",
-  "last_commit_at": "2026-12-04T04:24:45Z",
+  "last_commit_at": "2026-12-04T14:52:19Z",
   "contributors_count": 412,
-  "open_issues_count": 1342,
+  "open_issues_count": 1345,
   "release_cadence_days": 6,
   "operational_risk": "medium",
   "model_support": {
@@ -180,5 +180,5 @@
     "date": "2026-12-03T14:41:02Z",
     "url": "https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.3"
   },
-  "last_updated": "2026-12-04T11:51:54.680Z"
+  "last_updated": "2026-12-04T20:12:22.753Z"
 }
