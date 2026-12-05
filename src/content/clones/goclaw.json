@@ -48,9 +48,9 @@
   "multi_user": true,
   "plugin_ecosystem": "emerging",
   "license_type": "NOASSERTION",
-  "last_commit_at": "2026-12-04T13:09:00Z",
+  "last_commit_at": "2026-12-05T04:08:55Z",
   "contributors_count": 136,
-  "open_issues_count": 286,
+  "open_issues_count": 285,
   "release_cadence_days": 0,
   "operational_risk": "medium",
   "model_support": {
@@ -261,5 +261,5 @@
     "date": "2026-06-15T08:59:44Z",
     "url": "https://github.com/nextlevelbuilder/goclaw/releases/tag/v3.14.0"
   },
-  "last_updated": "2026-12-04T20:12:35.676Z"
+  "last_updated": "2026-12-05T04:57:29.057Z"
 }

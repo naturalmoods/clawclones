@@ -50,7 +50,7 @@
   "license_type": "Apache-2.0",
   "last_commit_at": "2026-11-05T05:31:17Z",
   "contributors_count": 122,
-  "open_issues_count": 912,
+  "open_issues_count": 915,
   "release_cadence_days": 3,
   "operational_risk": "medium",
   "model_support": {
@@ -153,5 +153,5 @@
     "date": "2026-09-09T11:29:49Z",
     "url": "https://github.com/iOfficeAI/AionUi/releases/tag/v2.2.2"
   },
-  "last_updated": "2026-12-04T20:12:27.007Z"
+  "last_updated": "2026-12-05T04:57:22.130Z"
 }
