@@ -155,15 +155,15 @@
       {
         "kind": "endpoint",
         "value": "open.bigmodel.cn",
-        "path": "agent/memory/embedding/provider.py",
-        "strength": "strong"
+        "path": "config.py",
+        "strength": "weak"
       }
     ],
     "default_model_last_touched": "2026-12-03T18:53:41Z",
     "default_model_released_at": null,
     "default_model_date_source": null,
-    "files_examined": 88,
-    "detected_at": "2026-12-04T05:01:56.172Z",
+    "files_examined": 90,
+    "detected_at": "2026-12-05T12:51:22.348Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
