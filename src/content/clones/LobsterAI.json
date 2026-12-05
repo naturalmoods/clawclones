@@ -49,7 +49,7 @@
   "license_type": "MIT",
   "last_commit_at": "2026-12-03T12:53:45Z",
   "contributors_count": 67,
-  "open_issues_count": 172,
+  "open_issues_count": 174,
   "release_cadence_days": 6,
   "operational_risk": "medium",
   "model_support": {
@@ -173,5 +173,5 @@
     "date": "2026-12-04T04:49:29Z",
     "url": "https://github.com/netease-youdao/LobsterAI/releases/tag/2026.12.3"
   },
-  "last_updated": "2026-12-05T04:57:28.130Z"
+  "last_updated": "2026-12-05T19:45:40.935Z"
 }
