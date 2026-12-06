@@ -4,7 +4,7 @@
   "language": "Python",
   "vibe_summary": "A massively popular open-source personal AI assistant and 'Agent Harness' that plans tasks, runs skills, and self-evolves with memory and knowledge. Multi-agent, multi-model, and multi-channel with a one-line install and an active skill hub.",
   "health_status": "healthy",
-  "github_stars": 48240,
+  "github_stars": 48247,
   "metrics": {
     "boot_time_ms": 220,
     "memory_mb": 85,
@@ -51,7 +51,7 @@
   "license_type": "MIT",
   "last_commit_at": "2026-12-05T11:59:02Z",
   "contributors_count": 241,
-  "open_issues_count": 80,
+  "open_issues_count": 85,
   "release_cadence_days": 14,
   "operational_risk": "medium",
   "model_support": {
@@ -194,5 +194,5 @@
     "date": "2026-11-26T02:18:46Z",
     "url": "https://github.com/zhayujie/CowAgent/releases/tag/2.3.0"
   },
-  "last_updated": "2026-12-05T19:45:59.966Z"
+  "last_updated": "2026-12-06T04:37:08.464Z"
 }
