@@ -90,17 +90,17 @@
         "strength": "weak"
       },
       {
+        "model": "gemini-2.5-flash",
+        "provider": "google",
+        "path": "crates/zeroclaw-providers/src/gemini.rs",
+        "line": "let model = \"gemini-2.5-flash\";",
+        "strength": "weak"
+      },
+      {
         "model": "gemini-3-pro-preview",
         "provider": "google",
         "path": "crates/zeroclaw-providers/src/gemini.rs",
         "line": "model: \"gemini-3-pro-preview\".to_string(),",
-        "strength": "weak"
-      },
-      {
-        "model": "gemini-2.5-flash",
-        "provider": "google",
-        "path": "crates/zeroclaw-providers/src/gemini.rs",
-        "line": "model: \"gemini-2.5-flash\".to_string(),",
         "strength": "weak"
       },
       {
@@ -227,8 +227,8 @@
     "default_model_last_touched": "2026-12-03T17:36:36Z",
     "default_model_released_at": "2026-09-22",
     "default_model_date_source": "catalogue",
-    "files_examined": 126,
-    "detected_at": "2026-12-05T12:51:11.206Z",
+    "files_examined": 127,
+    "detected_at": "2026-12-07T14:30:26.180Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [

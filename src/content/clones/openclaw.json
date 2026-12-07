@@ -149,6 +149,12 @@
         "strength": "strong"
       },
       {
+        "kind": "endpoint",
+        "value": "api.minimaxi.com",
+        "path": "src/agents/minimax-vlm.ts",
+        "strength": "strong"
+      },
+      {
         "kind": "dependency",
         "value": "@mistralai/mistralai",
         "path": "package.json",
@@ -231,7 +237,7 @@
     "default_model_released_at": null,
     "default_model_date_source": null,
     "files_examined": 341,
-    "detected_at": "2026-12-05T12:49:19.503Z",
+    "detected_at": "2026-12-07T14:28:28.787Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
