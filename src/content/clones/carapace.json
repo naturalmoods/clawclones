@@ -51,7 +51,7 @@
   "license_type": "Apache-2.0",
   "last_commit_at": "2026-12-05T04:47:04Z",
   "contributors_count": 5,
-  "open_issues_count": 15,
+  "open_issues_count": 22,
   "release_cadence_days": 7,
   "operational_risk": "low",
   "model_support": {
@@ -250,5 +250,5 @@
     "date": "2026-05-01T22:18:48Z",
     "url": "https://github.com/puremachinery/carapace/releases/tag/v0.8.0"
   },
-  "last_updated": "2026-12-07T04:55:20.313Z"
+  "last_updated": "2026-12-08T01:05:47.803Z"
 }

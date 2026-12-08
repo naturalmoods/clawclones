@@ -6,8 +6,8 @@
   },
   "ecosystem": {
     "total_clones": 50,
-    "total_stars": 1108352,
-    "total_stars_formatted": "1108.4k",
+    "total_stars": 1108797,
+    "total_stars_formatted": "1108.8k",
     "most_active_language": "Python",
     "language_breakdown": {
       "TypeScript": 11,
@@ -25,15 +25,15 @@
     "avg_sentiment": 55,
     "top_clone": {
       "name": "OpenClaw",
-      "stars": 395749,
+      "stars": 395815,
       "language": "TypeScript",
       "url": "https://clawclones.com/clones/openclaw/openclaw"
     }
   },
   "trending": {
     "name": "Hermes Agent",
-    "stars": 268812,
-    "stars_growth_7d": 1760,
+    "stars": 269026,
+    "stars_growth_7d": 1604,
     "language": "Python",
     "sentiment": 78,
     "vibe_summary": "A self-improving personal AI agent from Nous Research with a built-in learning loop that creates and refines skills from experience. It runs anywhere from a $5 VPS to serverless, with a polished TUI and multi-platform messaging gateway.",
@@ -47,26 +47,26 @@
     "visits": 116,
     "url": "https://clawclones.com/compare/agent-zero-vs-openclaw"
   },
-  "updated_at": "2026-12-07T23:59:59.999Z",
-  "generated_at": "2026-12-07T04:55:32.376Z",
+  "updated_at": "2026-12-08T23:59:59.999Z",
+  "generated_at": "2026-12-08T01:06:02.763Z",
   "freshness": {
-    "updated_at": "2026-12-07T23:59:59.999Z",
-    "generated_at": "2026-12-07T04:55:32.376Z",
+    "updated_at": "2026-12-08T23:59:59.999Z",
+    "generated_at": "2026-12-08T01:06:02.763Z",
     "source_age_hours": 0,
     "stale_threshold_hours": 336,
     "is_stale": false,
     "sources": {
       "clones": {
-        "updated_at": "2026-12-07T04:55:31.841Z",
+        "updated_at": "2026-12-08T01:06:02.351Z",
         "age_hours": 0
       },
       "history": {
-        "updated_at": "2026-12-07T23:59:59.999Z",
+        "updated_at": "2026-12-08T23:59:59.999Z",
         "age_hours": 0
       },
       "analytics": {
         "updated_at": "2026-12-07T23:59:59.999Z",
-        "age_hours": 0
+        "age_hours": 1.1
       }
     }
   }
