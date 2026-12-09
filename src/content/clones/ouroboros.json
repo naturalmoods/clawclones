@@ -4,7 +4,7 @@
   "language": "Python",
   "vibe_summary": "A self-creating, self-rewriting AI agent with persistent identity and durable memory across restarts. It coordinates a swarm of specialist agents and can modify its own code, prompts, tools, and dependencies.",
   "health_status": "healthy",
-  "github_stars": 1777,
+  "github_stars": 1778,
   "metrics": {
     "boot_time_ms": 250,
     "memory_mb": 90,
@@ -50,7 +50,7 @@
   "license_type": "MIT",
   "last_commit_at": "2026-12-06T03:29:44Z",
   "contributors_count": 64,
-  "open_issues_count": 421,
+  "open_issues_count": 432,
   "release_cadence_days": 5,
   "operational_risk": "high",
   "model_support": {
@@ -186,5 +186,5 @@
     "date": "2026-12-06T03:16:38Z",
     "url": "https://github.com/razzant/ouroboros/releases/tag/v7.13.3"
   },
-  "last_updated": "2026-12-08T22:56:32.844Z"
+  "last_updated": "2026-12-09T08:16:48.098Z"
 }
