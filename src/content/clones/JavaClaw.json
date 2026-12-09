@@ -65,22 +65,8 @@
     "aggregator_capable": false,
     "byo_endpoint": false,
     "provider_lock": null,
-    "default_model": {
-      "model": "gpt-4o",
-      "provider": "openai",
-      "path": "base/src/main/java/ai/javaclaw/llm/LlmProviderProperties.java",
-      "line": "*         model: gpt-4o",
-      "strength": "weak"
-    },
-    "default_models": [
-      {
-        "model": "gpt-4o",
-        "provider": "openai",
-        "path": "base/src/main/java/ai/javaclaw/llm/LlmProviderProperties.java",
-        "line": "*         model: gpt-4o",
-        "strength": "weak"
-      }
-    ],
+    "default_model": null,
+    "default_models": [],
     "default_model_ambiguous": false,
     "evidence": [
       {
@@ -96,23 +82,17 @@
         "strength": "strong"
       },
       {
-        "kind": "endpoint",
-        "value": "11434",
-        "path": "base/src/main/java/ai/javaclaw/llm/LlmProviderProperties.java",
-        "strength": "strong"
-      },
-      {
         "kind": "dependency",
         "value": "openai",
         "path": "app/build.gradle",
         "strength": "strong"
       }
     ],
-    "default_model_last_touched": "2026-09-15T12:54:43Z",
-    "default_model_released_at": "2024-05-13",
-    "default_model_date_source": "catalogue",
+    "default_model_last_touched": null,
+    "default_model_released_at": null,
+    "default_model_date_source": null,
     "files_examined": 66,
-    "detected_at": "2026-12-07T14:26:04.024Z",
+    "detected_at": "2026-12-09T17:30:02.511Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
