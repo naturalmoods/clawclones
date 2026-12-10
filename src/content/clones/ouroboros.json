@@ -50,7 +50,7 @@
   "license_type": "MIT",
   "last_commit_at": "2026-12-09T18:43:16Z",
   "contributors_count": 64,
-  "open_issues_count": 439,
+  "open_issues_count": 447,
   "release_cadence_days": 5,
   "operational_risk": "high",
   "model_support": {
@@ -186,5 +186,5 @@
     "date": "2026-12-06T03:16:38Z",
     "url": "https://github.com/razzant/ouroboros/releases/tag/v7.13.3"
   },
-  "last_updated": "2026-12-10T02:07:50.978Z"
+  "last_updated": "2026-12-10T11:50:37.863Z"
 }

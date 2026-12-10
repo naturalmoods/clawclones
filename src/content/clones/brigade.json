@@ -51,7 +51,7 @@
   "license_type": "MIT",
   "last_commit_at": "2026-11-04T07:19:49Z",
   "contributors_count": 12,
-  "open_issues_count": 46,
+  "open_issues_count": 47,
   "release_cadence_days": 7,
   "operational_risk": "medium",
   "model_support": {
@@ -214,5 +214,5 @@
     "date": "2026-11-04T07:20:01Z",
     "url": "https://github.com/spinabot/brigade/releases/tag/brigade-v1.39.2"
   },
-  "last_updated": "2026-12-10T02:07:54.088Z"
+  "last_updated": "2026-12-10T11:50:41.844Z"
 }

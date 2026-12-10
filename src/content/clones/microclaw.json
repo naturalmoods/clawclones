@@ -51,7 +51,7 @@
   "license_type": "MIT",
   "last_commit_at": "2026-12-07T05:52:14Z",
   "contributors_count": 30,
-  "open_issues_count": 1,
+  "open_issues_count": 2,
   "release_cadence_days": 0,
   "operational_risk": "medium",
   "model_support": {
@@ -190,5 +190,5 @@
     "date": "2026-12-05T22:34:03Z",
     "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.6"
   },
-  "last_updated": "2026-12-10T02:07:36.929Z"
+  "last_updated": "2026-12-10T11:50:23.032Z"
 }
