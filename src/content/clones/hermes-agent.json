@@ -297,11 +297,11 @@
         "strength": "strong"
       }
     ],
-    "default_model_last_touched": "2026-12-09T01:22:55Z",
+    "default_model_last_touched": "2026-12-10T12:51:27Z",
     "default_model_released_at": "2026-02-04",
     "default_model_date_source": "catalogue",
     "files_examined": 115,
-    "detected_at": "2026-12-09T17:32:07.191Z",
+    "detected_at": "2026-12-11T20:20:15.307Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [

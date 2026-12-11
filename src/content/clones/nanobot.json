@@ -101,7 +101,7 @@
         "model": "claude-sonnet-4",
         "provider": "anthropic",
         "path": "webui/src/dev/gallery/settings.tsx",
-        "line": "{ provider: \"anthropic\", model: \"claude-sonnet-4\", share: 0.4, speed: 33 + index % 5 },",
+        "line": "{ provider: \"anthropic\", model: \"claude-sonnet-4\", share: 0.4, speed: 33 + (index % 5) },",
         "strength": "weak"
       }
     ],
@@ -184,7 +184,7 @@
     "default_model_released_at": "2026-04-16",
     "default_model_date_source": "catalogue",
     "files_examined": 94,
-    "detected_at": "2026-12-09T17:30:23.536Z",
+    "detected_at": "2026-12-11T20:17:50.797Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
