@@ -6,8 +6,8 @@
   },
   "ecosystem": {
     "total_clones": 50,
-    "total_stars": 1112029,
-    "total_stars_formatted": "1112.0k",
+    "total_stars": 1112527,
+    "total_stars_formatted": "1112.5k",
     "most_active_language": "Python",
     "language_breakdown": {
       "TypeScript": 11,
@@ -25,20 +25,20 @@
     "avg_sentiment": 55,
     "top_clone": {
       "name": "OpenClaw",
-      "stars": 396034,
+      "stars": 396080,
       "language": "TypeScript",
       "url": "https://clawclones.com/clones/openclaw/openclaw"
     }
   },
   "trending": {
     "name": "Hermes Agent",
-    "stars": 270849,
-    "stars_growth_7d": 2315,
+    "stars": 271178,
+    "stars_growth_7d": 2425,
     "language": "Python",
     "sentiment": 78,
     "vibe_summary": "A self-improving personal AI agent from Nous Research with a built-in learning loop that creates and refines skills from experience. It runs anywhere from a $5 VPS to serverless, with a polished TUI and multi-platform messaging gateway.",
     "health": "healthy",
-    "latest_version": "v1.0.2",
+    "latest_version": "v1.0.3",
     "url": "https://clawclones.com/clones/NousResearch/hermes-agent"
   },
   "hot_vs": {
@@ -47,26 +47,26 @@
     "visits": 112,
     "url": "https://clawclones.com/compare/agent-zero-vs-openclaw"
   },
-  "updated_at": "2026-12-12T23:59:59.999Z",
-  "generated_at": "2026-12-12T12:44:57.609Z",
+  "updated_at": "2026-12-13T23:59:59.999Z",
+  "generated_at": "2026-12-13T03:43:33.596Z",
   "freshness": {
-    "updated_at": "2026-12-12T23:59:59.999Z",
-    "generated_at": "2026-12-12T12:44:57.609Z",
+    "updated_at": "2026-12-13T23:59:59.999Z",
+    "generated_at": "2026-12-13T03:43:33.596Z",
     "source_age_hours": 0,
     "stale_threshold_hours": 336,
     "is_stale": false,
     "sources": {
       "clones": {
-        "updated_at": "2026-12-12T12:44:57.061Z",
+        "updated_at": "2026-12-13T03:43:33.332Z",
         "age_hours": 0
       },
       "history": {
-        "updated_at": "2026-12-12T23:59:59.999Z",
+        "updated_at": "2026-12-13T23:59:59.999Z",
         "age_hours": 0
       },
       "analytics": {
         "updated_at": "2026-12-12T23:59:59.999Z",
-        "age_hours": 0
+        "age_hours": 3.7
       }
     }
   }
