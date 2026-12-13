@@ -102,7 +102,7 @@
       {
         "kind": "env_key",
         "value": "DEEPSEEK_API_KEY",
-        "path": "channel/web/api/models.py",
+        "path": "agent/tools/web_search/providers.py",
         "strength": "strong"
       },
       {
@@ -162,7 +162,7 @@
       {
         "kind": "env_key",
         "value": "ZHIPUAI_API_KEY",
-        "path": "channel/web/api/models.py",
+        "path": "agent/tools/web_search/providers.py",
         "strength": "strong"
       },
       {
@@ -175,8 +175,8 @@
     "default_model_last_touched": "2026-12-03T18:53:41Z",
     "default_model_released_at": null,
     "default_model_date_source": null,
-    "files_examined": 90,
-    "detected_at": "2026-12-11T20:24:14.612Z",
+    "files_examined": 94,
+    "detected_at": "2026-12-13T18:42:22.717Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
