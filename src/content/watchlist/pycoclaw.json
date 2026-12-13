@@ -1,7 +1,7 @@
 {
   "id": "jetpax/pycoclaw",
   "name": "Pycoclaw",
-  "language": "Astro",
+  "language": "Python",
   "vibe_summary": "pycoclaw - a new project under observation.",
   "health_status": "healthy",
   "github_stars": 167,
@@ -47,14 +47,14 @@
   "evidence_confidence": 20,
   "content_ops": {
     "last_generated_at": "2026-03-13T04:57:32.980Z",
-    "last_reviewed_at": "2026-12-12T21:12:02.775Z",
+    "last_reviewed_at": "2026-12-13T20:32:54.763Z",
     "refresh_mode": "refresh",
     "source_window": "GitHub metadata, README, recent commits, latest release, Reddit, Brave search; watchlist mode without full AI rewrite",
     "change_reason": "Watchlist refresh using lightweight repository signals.",
     "generation_version": "clawclones-v2-decision-support"
   },
   "overview_markdown": "",
-  "last_updated": "2026-12-12T21:12:02.775Z",
+  "last_updated": "2026-12-13T20:32:54.763Z",
   "watchlist_added": "2026-03-13T00:10:01.123Z",
   "promotion_status": "observing"
 }
