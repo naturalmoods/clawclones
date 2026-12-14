@@ -6,8 +6,8 @@
   },
   "ecosystem": {
     "total_clones": 50,
-    "total_stars": 1113301,
-    "total_stars_formatted": "1113.3k",
+    "total_stars": 1113662,
+    "total_stars_formatted": "1113.7k",
     "most_active_language": "Python",
     "language_breakdown": {
       "TypeScript": 11,
@@ -25,15 +25,15 @@
     "avg_sentiment": 55,
     "top_clone": {
       "name": "OpenClaw",
-      "stars": 396131,
+      "stars": 396141,
       "language": "TypeScript",
       "url": "https://clawclones.com/clones/openclaw/openclaw"
     }
   },
   "trending": {
     "name": "Hermes Agent",
-    "stars": 271727,
-    "stars_growth_7d": 2915,
+    "stars": 271970,
+    "stars_growth_7d": 3158,
     "language": "Python",
     "sentiment": 78,
     "vibe_summary": "A self-improving personal AI agent from Nous Research with a built-in learning loop that creates and refines skills from experience. It runs anywhere from a $5 VPS to serverless, with a polished TUI and multi-platform messaging gateway.",
@@ -42,22 +42,22 @@
     "url": "https://clawclones.com/clones/NousResearch/hermes-agent"
   },
   "hot_vs": {
-    "clone_a": "copaw",
-    "clone_b": "FreeClaw",
-    "visits": 15,
-    "url": "https://clawclones.com/compare/copaw-vs-freeclaw"
+    "clone_a": "AionUi",
+    "clone_b": "gitclaw",
+    "visits": 16,
+    "url": "https://clawclones.com/compare/aionui-vs-gitclaw"
   },
   "updated_at": "2026-12-14T23:59:59.999Z",
-  "generated_at": "2026-12-14T03:04:19.108Z",
+  "generated_at": "2026-12-14T11:18:04.483Z",
   "freshness": {
     "updated_at": "2026-12-14T23:59:59.999Z",
-    "generated_at": "2026-12-14T03:04:19.108Z",
+    "generated_at": "2026-12-14T11:18:04.483Z",
     "source_age_hours": 0,
     "stale_threshold_hours": 336,
     "is_stale": false,
     "sources": {
       "clones": {
-        "updated_at": "2026-12-14T03:04:18.840Z",
+        "updated_at": "2026-12-14T11:18:03.678Z",
         "age_hours": 0
       },
       "history": {
@@ -65,8 +65,8 @@
         "age_hours": 0
       },
       "analytics": {
-        "updated_at": "2026-12-13T23:59:59.999Z",
-        "age_hours": 3.1
+        "updated_at": "2026-12-14T23:59:59.999Z",
+        "age_hours": 0
       }
     }
   }

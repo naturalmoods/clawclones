@@ -538,7 +538,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 396131
+      "stars": 396141
     }
   ],
   "zeroclaw-labs/zeroclaw": [
@@ -1080,7 +1080,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 33763
+      "stars": 33772
     }
   ],
   "qwibitai/nanoclaw": [
@@ -1622,7 +1622,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 31275
+      "stars": 31276
     }
   ],
   "HKUDS/nanobot": [
@@ -2164,7 +2164,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 50742
+      "stars": 50752
     }
   ],
   "sipeed/picoclaw": [
@@ -2706,7 +2706,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 30215
+      "stars": 30217
     }
   ],
   "hesreallyhim/awesome-claude-code": [
@@ -3254,7 +3254,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 12723
+      "stars": 12725
     }
   ],
   "memovai/mimiclaw": [
@@ -4338,7 +4338,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 3640
+      "stars": 3641
     }
   ],
   "nullclaw/nullclaw": [
@@ -7054,7 +7054,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 3006
+      "stars": 3009
     }
   ],
   "ruvnet/ruvector": [
@@ -11402,7 +11402,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 1793
+      "stars": 1794
     }
   ],
   "zofrasca/lightclaw": [
@@ -12486,7 +12486,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 34841
+      "stars": 34849
     }
   ],
   "NevaMind-AI/memUBot": [
@@ -15738,7 +15738,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 38766
+      "stars": 38779
     }
   ],
   "netease-youdao/LobsterAI": [
@@ -16280,7 +16280,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 6678
+      "stars": 6697
     }
   ],
   "open-gitagent/gitclaw": [
@@ -17364,7 +17364,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 48382
+      "stars": 48404
     }
   ],
   "unitedbyai/droidclaw": [
@@ -20074,7 +20074,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 2448
+      "stars": 2449
     }
   ],
   "poco-ai/poco-agent": [
@@ -21158,7 +21158,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 271727
+      "stars": 271970
     }
   ],
   "nextlevelbuilder/goclaw": [
@@ -21700,7 +21700,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 3734
+      "stars": 3737
     }
   ],
   "aiming-lab/MetaClaw": [
@@ -22242,7 +22242,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 3467
+      "stars": 3468
     }
   ],
   "loongclaw-ai/loongclaw": [
@@ -23326,7 +23326,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 20115
+      "stars": 20118
     }
   ],
   "ClawRunr/JavaClaw": [
@@ -24776,7 +24776,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 11388
+      "stars": 11387
     }
   ],
   "zhayujie/CowAgent": [
@@ -25066,7 +25066,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 48331
+      "stars": 48340
     }
   ],
   "the-open-agent/openagent": [
@@ -25352,7 +25352,7 @@
     },
     {
       "date": "2026-12-14",
-      "stars": 5792
+      "stars": 5793
     }
   ]
 }

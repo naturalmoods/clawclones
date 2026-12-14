@@ -50,7 +50,7 @@
   "plugin_ecosystem": "emerging",
   "license_type": "Apache-2.0",
   "last_commit_at": "2026-05-12T18:42:08Z",
-  "contributors_count": 75,
+  "contributors_count": 76,
   "open_issues_count": 142,
   "release_cadence_days": 3,
   "operational_risk": "medium",
@@ -353,5 +353,5 @@
     "date": "2026-05-12T18:42:42Z",
     "url": "https://github.com/RightNow-AI/openfang/releases/tag/v0.6.9"
   },
-  "last_updated": "2026-12-14T03:04:08.633Z"
+  "last_updated": "2026-12-14T11:17:53.255Z"
 }
