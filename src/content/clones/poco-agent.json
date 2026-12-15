@@ -50,7 +50,7 @@
   "plugin_ecosystem": "emerging",
   "license_type": "MIT",
   "last_commit_at": "2026-09-22T11:40:25Z",
-  "contributors_count": 9,
+  "contributors_count": 8,
   "open_issues_count": 3,
   "release_cadence_days": 9,
   "operational_risk": "medium",
@@ -201,5 +201,5 @@
     "date": "2026-06-18T02:32:30Z",
     "url": "https://github.com/poco-ai/poco-claw/releases/tag/0.5.7"
   },
-  "last_updated": "2026-12-15T09:19:20.445Z"
+  "last_updated": "2026-12-15T17:21:01.895Z"
 }
