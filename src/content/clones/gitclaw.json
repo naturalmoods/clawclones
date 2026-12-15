@@ -51,7 +51,7 @@
   "license_type": "MIT",
   "last_commit_at": "2026-11-03T17:40:23Z",
   "contributors_count": 9,
-  "open_issues_count": 62,
+  "open_issues_count": 63,
   "release_cadence_days": 27,
   "operational_risk": "medium",
   "model_support": {
@@ -195,5 +195,5 @@
     "date": "2026-11-08T16:15:46Z",
     "url": "https://github.com/open-gitagent/gitagent/releases/tag/v3.0.0"
   },
-  "last_updated": "2026-12-14T11:17:44.695Z"
+  "last_updated": "2026-12-15T09:19:16.987Z"
 }
