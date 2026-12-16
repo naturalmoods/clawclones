@@ -131,7 +131,7 @@
       {
         "kind": "env_key",
         "value": "FIREWORKS_API_KEY",
-        "path": "hermes_cli/providers.py",
+        "path": "hermes_cli/config_defaults.py",
         "strength": "weak"
       },
       {
@@ -214,9 +214,9 @@
       },
       {
         "kind": "env_key",
-        "value": "OLLAMA_HOST",
-        "path": "hermes_cli/models_local.py",
-        "strength": "strong"
+        "value": "OLLAMA_BASE_URL",
+        "path": "hermes_cli/config_defaults.py",
+        "strength": "weak"
       },
       {
         "kind": "dependency",
@@ -233,13 +233,13 @@
       {
         "kind": "env_key",
         "value": "configurable base URL",
-        "path": "hermes_cli/model_setup.py",
+        "path": "acp_adapter/model_catalog.py",
         "strength": "strong"
       },
       {
         "kind": "env_key",
         "value": "configurable base URL",
-        "path": "hermes_cli/models_local.py",
+        "path": "agent/model_metadata_auth.py",
         "strength": "strong"
       },
       {
@@ -291,17 +291,17 @@
         "strength": "strong"
       },
       {
-        "kind": "env_key",
-        "value": "ZHIPU_API_KEY",
-        "path": "agent/redact.py",
+        "kind": "endpoint",
+        "value": "open.bigmodel.cn",
+        "path": ".env.example",
         "strength": "strong"
       }
     ],
     "default_model_last_touched": "2026-12-10T12:51:27Z",
     "default_model_released_at": "2026-02-04",
     "default_model_date_source": "catalogue",
-    "files_examined": 115,
-    "detected_at": "2026-12-13T18:39:58.464Z",
+    "files_examined": 88,
+    "detected_at": "2026-12-16T00:00:07.115Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [

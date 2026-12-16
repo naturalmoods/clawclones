@@ -57,24 +57,32 @@
   "model_support": {
     "providers": [
       "anthropic",
+      "bedrock",
       "groq",
       "openai",
       "openai-compatible",
       "openrouter"
     ],
-    "provider_count": 3,
+    "provider_count": 4,
     "local_capable": false,
     "aggregator_capable": true,
     "byo_endpoint": true,
     "provider_lock": null,
     "default_model": {
-      "model": "MiniMax-M4",
-      "provider": "minimax",
-      "path": "nanobot/providers/registry.py",
-      "line": "max_output_tokens=131_072 if model == \"MiniMax-M4\" else None,",
-      "strength": "weak"
+      "model": "claude-opus-4-7",
+      "provider": "anthropic",
+      "path": "nanobot/providers/bedrock_provider.py",
+      "line": "default_model: str = \"bedrock/global.anthropic.claude-opus-4-7\",",
+      "strength": "strong"
     },
     "default_models": [
+      {
+        "model": "claude-opus-4-7",
+        "provider": "anthropic",
+        "path": "nanobot/providers/bedrock_provider.py",
+        "line": "default_model: str = \"bedrock/global.anthropic.claude-opus-4-7\",",
+        "strength": "strong"
+      },
       {
         "model": "MiniMax-M4",
         "provider": "minimax",
@@ -116,6 +124,18 @@
         "kind": "endpoint",
         "value": "api.anthropic.com",
         "path": "nanobot/webui/provider_connection.py",
+        "strength": "strong"
+      },
+      {
+        "kind": "env_key",
+        "value": "AWS_BEARER_TOKEN_BEDROCK",
+        "path": "nanobot/providers/bedrock_provider.py",
+        "strength": "strong"
+      },
+      {
+        "kind": "endpoint",
+        "value": "bedrock-runtime",
+        "path": "nanobot/providers/bedrock_provider.py",
         "strength": "strong"
       },
       {
@@ -167,11 +187,11 @@
         "strength": "strong"
       }
     ],
-    "default_model_last_touched": "2026-12-12T09:50:50Z",
-    "default_model_released_at": "2026-12-03",
+    "default_model_last_touched": "2026-12-03T05:40:47Z",
+    "default_model_released_at": "2026-04-16",
     "default_model_date_source": "catalogue",
     "files_examined": 94,
-    "detected_at": "2026-12-13T18:38:34.788Z",
+    "detected_at": "2026-12-15T23:57:25.782Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
