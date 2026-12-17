@@ -132,7 +132,7 @@
       {
         "kind": "dependency",
         "value": "openai",
-        "path": "requirements-optional.txt",
+        "path": "eval/requirements.txt",
         "strength": "strong"
       },
       {
@@ -175,8 +175,8 @@
     "default_model_last_touched": "2026-12-03T18:53:41Z",
     "default_model_released_at": null,
     "default_model_date_source": null,
-    "files_examined": 94,
-    "detected_at": "2026-12-16T00:06:09.625Z",
+    "files_examined": 95,
+    "detected_at": "2026-12-17T10:46:17.656Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
