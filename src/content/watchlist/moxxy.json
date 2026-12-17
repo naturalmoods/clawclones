@@ -4,7 +4,7 @@
   "language": "TypeScript",
   "vibe_summary": "Moxxy Personal Assistant",
   "health_status": "healthy",
-  "github_stars": 6,
+  "github_stars": 7,
   "metrics": {
     "boot_time_ms": 0,
     "memory_mb": 0,
@@ -47,7 +47,7 @@
   "evidence_confidence": 20,
   "content_ops": {
     "last_generated_at": "2026-03-13T04:57:22.265Z",
-    "last_reviewed_at": "2026-12-16T16:26:54.957Z",
+    "last_reviewed_at": "2026-12-17T12:01:21.255Z",
     "refresh_mode": "refresh",
     "source_window": "GitHub metadata, README, recent commits, latest release, Reddit, Brave search; watchlist mode without full AI rewrite",
     "change_reason": "Watchlist refresh using lightweight repository signals.",
@@ -55,11 +55,11 @@
   },
   "overview_markdown": "",
   "latest_release": {
-    "version": "desktop-v0.51.6",
-    "date": "2026-12-16T15:48:01Z",
-    "url": "https://github.com/moxxy-ai/moxxy/releases/tag/desktop-v0.51.6"
+    "version": "desktop-v0.54.1",
+    "date": "2026-12-16T17:54:11Z",
+    "url": "https://github.com/moxxy-ai/moxxy/releases/tag/desktop-v0.54.1"
   },
-  "last_updated": "2026-12-16T16:26:54.957Z",
+  "last_updated": "2026-12-17T12:01:21.255Z",
   "watchlist_added": "2026-03-05T04:46:03.370Z",
   "promotion_status": "observing"
 }
