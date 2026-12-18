@@ -47,7 +47,7 @@
   "multi_user": false,
   "plugin_ecosystem": "emerging",
   "license_type": "Apache-2.0",
-  "last_commit_at": "2026-12-17T07:30:05Z",
+  "last_commit_at": "2026-12-18T13:02:37Z",
   "contributors_count": 41,
   "open_issues_count": 100,
   "release_cadence_days": null,
@@ -113,5 +113,5 @@
     "date": "2026-06-12T12:11:00Z",
     "url": "https://github.com/espressif/esp-claw/releases/tag/v0.1.0"
   },
-  "last_updated": "2026-12-18T02:57:40.223Z"
+  "last_updated": "2026-12-18T17:15:15.610Z"
 }
