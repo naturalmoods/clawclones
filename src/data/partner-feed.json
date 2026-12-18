@@ -6,8 +6,8 @@
   },
   "ecosystem": {
     "total_clones": 50,
-    "total_stars": 1116010,
-    "total_stars_formatted": "1116.0k",
+    "total_stars": 1116220,
+    "total_stars_formatted": "1116.2k",
     "most_active_language": "Python",
     "language_breakdown": {
       "TypeScript": 11,
@@ -25,15 +25,15 @@
     "avg_sentiment": 55,
     "top_clone": {
       "name": "OpenClaw",
-      "stars": 396355,
+      "stars": 396375,
       "language": "TypeScript",
       "url": "https://clawclones.com/clones/openclaw/openclaw"
     }
   },
   "trending": {
     "name": "Hermes Agent",
-    "stars": 273840,
-    "stars_growth_7d": 3976,
+    "stars": 273967,
+    "stars_growth_7d": 3410,
     "language": "Python",
     "sentiment": 78,
     "vibe_summary": "A self-improving personal AI agent from Nous Research with a built-in learning loop that creates and refines skills from experience. It runs anywhere from a $5 VPS to serverless, with a polished TUI and multi-platform messaging gateway.",
@@ -47,25 +47,25 @@
     "visits": 15,
     "url": "https://clawclones.com/compare/copaw-vs-lobsterai"
   },
-  "updated_at": "2026-12-17T23:59:59.999Z",
-  "generated_at": "2026-12-17T17:31:37.827Z",
+  "updated_at": "2026-12-18T23:59:59.999Z",
+  "generated_at": "2026-12-18T02:58:11.322Z",
   "freshness": {
-    "updated_at": "2026-12-17T23:59:59.999Z",
-    "generated_at": "2026-12-17T17:31:37.827Z",
+    "updated_at": "2026-12-18T23:59:59.999Z",
+    "generated_at": "2026-12-18T02:58:11.322Z",
     "source_age_hours": 0,
     "stale_threshold_hours": 336,
     "is_stale": false,
     "sources": {
       "clones": {
-        "updated_at": "2026-12-17T17:31:37.505Z",
+        "updated_at": "2026-12-18T02:58:10.533Z",
         "age_hours": 0
       },
       "history": {
-        "updated_at": "2026-12-17T23:59:59.999Z",
+        "updated_at": "2026-12-18T23:59:59.999Z",
         "age_hours": 0
       },
       "analytics": {
-        "updated_at": "2026-12-17T23:59:59.999Z",
+        "updated_at": "2026-12-18T23:59:59.999Z",
         "age_hours": 0
       }
     }
