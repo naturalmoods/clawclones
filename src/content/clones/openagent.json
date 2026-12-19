@@ -202,13 +202,13 @@
       {
         "kind": "endpoint",
         "value": "11434",
-        "path": "web-old/src/ProviderSetting.js",
+        "path": "embedding/provider.go",
         "strength": "strong"
       },
       {
         "kind": "endpoint",
         "value": "11434",
-        "path": "web/src/lib/provider-setting.ts",
+        "path": "web-old/src/ProviderSetting.js",
         "strength": "strong"
       },
       {
@@ -232,7 +232,7 @@
       {
         "kind": "prose",
         "value": "openai-compatible",
-        "path": "web-old/src/ProviderSetting.js",
+        "path": "embedding/provider.go",
         "strength": "strong"
       },
       {
@@ -284,11 +284,11 @@
         "strength": "strong"
       }
     ],
-    "default_model_last_touched": "2026-09-17T13:05:53Z",
+    "default_model_last_touched": "2026-07-05T11:01:56Z",
     "default_model_released_at": null,
     "default_model_date_source": null,
     "files_examined": 77,
-    "detected_at": "2026-12-17T10:45:43.577Z",
+    "detected_at": "2026-12-19T09:52:05.594Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [

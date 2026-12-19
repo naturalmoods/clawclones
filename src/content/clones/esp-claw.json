@@ -54,9 +54,11 @@
   "operational_risk": "medium",
   "model_support": {
     "providers": [
+      "anthropic",
+      "openai",
       "openai-compatible"
     ],
-    "provider_count": 0,
+    "provider_count": 2,
     "local_capable": false,
     "aggregator_capable": false,
     "byo_endpoint": true,
@@ -66,23 +68,41 @@
     "default_model_ambiguous": false,
     "evidence": [
       {
-        "kind": "env_key",
-        "value": "configurable base URL",
-        "path": "components/claw_modules/claw_core/src/llm/claw_llm_runtime.c",
+        "kind": "adapter_file",
+        "value": "anthropic.rs",
+        "path": "agent-framework/crates/claw-api/src/backends/anthropic.rs",
+        "strength": "strong"
+      },
+      {
+        "kind": "endpoint",
+        "value": "api.openai.com",
+        "path": "agent-framework/crates/claw-cli/.env.example",
+        "strength": "strong"
+      },
+      {
+        "kind": "endpoint",
+        "value": "api.openai.com",
+        "path": "agent-framework/crates/claw-core/.env.example",
         "strength": "strong"
       },
       {
         "kind": "env_key",
         "value": "configurable base URL",
-        "path": "application/edge_agent/components/http_server/frontend_source/src/api/client.ts",
+        "path": "application/edge_agent/components/http_server/frontend_source/src/api/configSchema.ts",
+        "strength": "strong"
+      },
+      {
+        "kind": "env_key",
+        "value": "configurable base URL",
+        "path": "application/edge_agent/components/http_server/frontend_source/src/components/system/ModelField.tsx",
         "strength": "strong"
       }
     ],
     "default_model_last_touched": null,
     "default_model_released_at": null,
     "default_model_date_source": null,
-    "files_examined": 26,
-    "detected_at": "2026-12-17T10:41:45.876Z",
+    "files_examined": 92,
+    "detected_at": "2026-12-19T09:45:31.067Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
