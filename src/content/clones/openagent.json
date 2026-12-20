@@ -49,9 +49,9 @@
   "multi_user": true,
   "plugin_ecosystem": "emerging",
   "license_type": "Apache-2.0",
-  "last_commit_at": "2026-12-19T08:23:14Z",
-  "contributors_count": 74,
-  "open_issues_count": 50,
+  "last_commit_at": "2026-12-19T18:03:12Z",
+  "contributors_count": 75,
+  "open_issues_count": 49,
   "release_cadence_days": 1,
   "operational_risk": "medium",
   "model_support": {
@@ -319,5 +319,5 @@
     "date": "2026-09-01T14:04:35Z",
     "url": "https://github.com/the-open-agent/openagent/releases/tag/v2.89.2"
   },
-  "last_updated": "2026-12-19T16:24:21.589Z"
+  "last_updated": "2026-12-20T02:39:12.864Z"
 }
