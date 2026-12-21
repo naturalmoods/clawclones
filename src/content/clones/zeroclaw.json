@@ -190,13 +190,13 @@
       {
         "kind": "env_key",
         "value": "configurable base URL",
-        "path": "crates/zeroclaw-channels/src/git/providers/gitea/provider.rs",
+        "path": "crates/zeroclaw-a2a/src/a2a_client/config.rs",
         "strength": "strong"
       },
       {
         "kind": "env_key",
         "value": "configurable base URL",
-        "path": "crates/zeroclaw-providers/src/gemini.rs",
+        "path": "crates/zeroclaw-channels/src/git/providers/gitea/provider.rs",
         "strength": "strong"
       },
       {
@@ -224,11 +224,11 @@
         "strength": "strong"
       }
     ],
-    "default_model_last_touched": "2026-12-17T08:43:31Z",
+    "default_model_last_touched": "2026-12-21T05:14:29Z",
     "default_model_released_at": "2026-09-22",
     "default_model_date_source": "catalogue",
-    "files_examined": 135,
-    "detected_at": "2026-12-19T09:52:55.732Z",
+    "files_examined": 140,
+    "detected_at": "2026-12-21T11:26:53.387Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
