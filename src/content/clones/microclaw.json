@@ -4,7 +4,7 @@
   "language": "Rust",
   "vibe_summary": "A self-hosted Rust agent platform inspired by nanoclaw, shipping one embeddable agent core across a server, a native GPUI desktop app, and an SDK. It emphasizes durable sessions, persistent memory, and governed tool access with recent security-hardening commits.",
   "health_status": "healthy",
-  "github_stars": 760,
+  "github_stars": 761,
   "metrics": {
     "boot_time_ms": 8,
     "memory_mb": 1.8,
@@ -190,5 +190,5 @@
     "date": "2026-12-10T22:37:37Z",
     "url": "https://github.com/microclaw/microclaw/releases/tag/v1.8.7"
   },
-  "last_updated": "2026-12-21T02:55:16.945Z"
+  "last_updated": "2026-12-21T20:41:21.383Z"
 }
