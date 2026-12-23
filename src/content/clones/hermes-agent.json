@@ -233,13 +233,13 @@
       {
         "kind": "env_key",
         "value": "configurable base URL",
-        "path": "hermes_cli/model_setup.py",
+        "path": "hermes_sdk/models.py",
         "strength": "strong"
       },
       {
         "kind": "env_key",
         "value": "configurable base URL",
-        "path": "hermes_cli/models_local.py",
+        "path": "hermes_cli/model_setup.py",
         "strength": "strong"
       },
       {
@@ -300,8 +300,8 @@
     "default_model_last_touched": "2026-12-10T12:51:27Z",
     "default_model_released_at": "2026-02-04",
     "default_model_date_source": "catalogue",
-    "files_examined": 115,
-    "detected_at": "2026-12-21T11:23:56.818Z",
+    "files_examined": 114,
+    "detected_at": "2026-12-23T11:07:57.096Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
