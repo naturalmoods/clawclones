@@ -4,7 +4,7 @@
   "language": "TypeScript",
   "vibe_summary": "A polished, corporate-backed desktop agent from NetEase Youdao that layers a Cowork session UI on top of OpenClaw as its runtime. Its standout angle is real-desktop tool execution with phone-based remote control via WeChat, Feishu, DingTalk, and Telegram.",
   "health_status": "healthy",
-  "github_stars": 6823,
+  "github_stars": 6834,
   "metrics": {
     "boot_time_ms": 250,
     "memory_mb": 90,
@@ -49,7 +49,7 @@
   "license_type": "MIT",
   "last_commit_at": "2026-12-22T14:09:44Z",
   "contributors_count": 67,
-  "open_issues_count": 208,
+  "open_issues_count": 209,
   "release_cadence_days": 5,
   "operational_risk": "medium",
   "model_support": {
@@ -173,5 +173,5 @@
     "date": "2026-12-22T15:30:29Z",
     "url": "https://github.com/netease-youdao/LobsterAI/releases/tag/2026.12.22"
   },
-  "last_updated": "2026-12-23T03:51:35.708Z"
+  "last_updated": "2026-12-23T18:32:39.649Z"
 }
