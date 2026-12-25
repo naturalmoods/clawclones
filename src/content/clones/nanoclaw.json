@@ -51,7 +51,7 @@
   "license_type": "MIT",
   "last_commit_at": "2026-12-24T13:44:09Z",
   "contributors_count": 194,
-  "open_issues_count": 1080,
+  "open_issues_count": 1081,
   "release_cadence_days": 7,
   "operational_risk": "medium",
   "model_support": {
@@ -148,5 +148,5 @@
     "date": "2026-11-20T18:45:10Z",
     "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0"
   },
-  "last_updated": "2026-12-24T18:11:28.235Z"
+  "last_updated": "2026-12-25T03:41:27.033Z"
 }

@@ -4,7 +4,7 @@
   "language": "Shell",
   "vibe_summary": "A delightfully minimal OpenClaw-inspired assistant written in ~4k lines of pure Bash, using only standard Unix utilities and named pipes. It's a hacker's toy that runs almost anywhere with zero runtime dependencies.",
   "health_status": "healthy",
-  "github_stars": 6,
+  "github_stars": 7,
   "metrics": {
     "boot_time_ms": 15,
     "memory_mb": 5,
@@ -183,5 +183,5 @@
     "date": "2026-02-12T17:15:49Z",
     "url": "https://github.com/uraimo/bashobot/releases/tag/0.9.0"
   },
-  "last_updated": "2026-12-24T18:11:37.459Z"
+  "last_updated": "2026-12-25T03:41:35.460Z"
 }
