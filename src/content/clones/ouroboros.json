@@ -154,8 +154,8 @@
     "default_model_last_touched": null,
     "default_model_released_at": null,
     "default_model_date_source": null,
-    "files_examined": 65,
-    "detected_at": "2026-12-23T11:11:30.251Z",
+    "files_examined": 67,
+    "detected_at": "2026-12-25T11:24:53.500Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [

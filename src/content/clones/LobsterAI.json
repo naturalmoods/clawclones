@@ -102,16 +102,16 @@
         "strength": "strong"
       },
       {
-        "kind": "endpoint",
-        "value": "generativelanguage.googleapis.com",
-        "path": "src/renderer/services/config.ts",
+        "kind": "env_key",
+        "value": "GEMINI_MODEL",
+        "path": "src/shared/providers/index.ts",
         "strength": "strong"
       },
       {
         "kind": "endpoint",
         "value": "generativelanguage.googleapis.com",
-        "path": "src/shared/providers/constants.ts",
-        "strength": "weak"
+        "path": "src/renderer/services/config.ts",
+        "strength": "strong"
       },
       {
         "kind": "prose",
@@ -142,7 +142,7 @@
     "default_model_released_at": "2026-04-24",
     "default_model_date_source": "catalogue",
     "files_examined": 104,
-    "detected_at": "2026-12-23T11:07:17.961Z",
+    "detected_at": "2026-12-25T11:19:32.735Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
