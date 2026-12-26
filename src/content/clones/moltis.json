@@ -51,7 +51,7 @@
   "multi_user": false,
   "plugin_ecosystem": "limited",
   "license_type": "MIT",
-  "last_commit_at": "2026-12-22T05:35:33Z",
+  "last_commit_at": "2026-12-25T23:57:13Z",
   "contributors_count": 71,
   "open_issues_count": 123,
   "release_cadence_days": 6,
@@ -245,5 +245,5 @@
     "date": "2026-10-23T19:29:03Z",
     "url": "https://github.com/moltis-org/moltis/releases/tag/20261023.01"
   },
-  "last_updated": "2026-12-25T18:12:29.954Z"
+  "last_updated": "2026-12-26T03:38:40.412Z"
 }
