@@ -6,6 +6,7 @@ import QuickSearchWrapper from "../components/QuickSearchWrapper.astro";
 import QuickSearchModal from "../components/QuickSearchModal";
 import { getCollection } from "astro:content";
 import { formatSignalDate } from "../lib/content-signals";
+import { CONTACT_EMAIL } from "../lib/site";
 
 const clones = await getCollection("clones");
 const searchClones = clones.map(({ id, data }) => ({
@@ -139,6 +140,14 @@ const lastRefreshedAt = clones.reduce(
 	<body
 		class="min-h-screen bg-paper text-pale-slate antialiased relative overflow-x-hidden font-sans"
 	>
+		<!-- Not sticky: the tables pin their headers at top-14, right under the nav. -->
+		<aside aria-label="Domain for sale" class="bg-accent text-paper text-center text-[13px] px-4 py-2">
+			ClawClones.com is for sale.{" "}
+			<a
+				href={`mailto:${CONTACT_EMAIL}?subject=ClawClones.com%20domain`}
+				class="font-medium underline underline-offset-4"
+			>Make an offer</a>
+		</aside>
 		<!--
 		  Above the mobile menu (z-60) on purpose: the drawer's backdrop would
 		  otherwise cover the header's own close button. The panel clears the
