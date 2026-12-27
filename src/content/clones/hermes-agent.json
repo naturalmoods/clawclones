@@ -60,7 +60,6 @@
       "fireworks",
       "google",
       "groq",
-      "litellm",
       "minimax",
       "mistral",
       "moonshot",
@@ -157,18 +156,6 @@
         "value": "GROQ_MODEL",
         "path": ".env.example",
         "strength": "strong"
-      },
-      {
-        "kind": "endpoint",
-        "value": "litellm",
-        "path": "hermes_cli/model_normalize.py",
-        "strength": "strong"
-      },
-      {
-        "kind": "endpoint",
-        "value": "litellm",
-        "path": "agent/model_metadata.py",
-        "strength": "weak"
       },
       {
         "kind": "env_key",
@@ -300,8 +287,8 @@
     "default_model_last_touched": "2026-12-10T12:51:27Z",
     "default_model_released_at": "2026-02-04",
     "default_model_date_source": "catalogue",
-    "files_examined": 112,
-    "detected_at": "2026-12-25T11:20:30.067Z",
+    "files_examined": 115,
+    "detected_at": "2026-12-27T10:55:17.057Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
