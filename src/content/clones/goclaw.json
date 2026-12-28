@@ -50,7 +50,7 @@
   "license_type": "NOASSERTION",
   "last_commit_at": "2026-12-26T13:16:11Z",
   "contributors_count": 146,
-  "open_issues_count": 297,
+  "open_issues_count": 299,
   "release_cadence_days": 0,
   "operational_risk": "medium",
   "model_support": {
@@ -261,5 +261,5 @@
     "date": "2026-06-15T08:59:44Z",
     "url": "https://github.com/nextlevelbuilder/goclaw/releases/tag/v3.14.0"
   },
-  "last_updated": "2026-12-27T17:42:10.793Z"
+  "last_updated": "2026-12-28T03:41:43.853Z"
 }
