@@ -47,7 +47,7 @@
   "multi_user": false,
   "plugin_ecosystem": "limited",
   "license_type": "MIT",
-  "last_commit_at": "2026-12-19T04:12:50Z",
+  "last_commit_at": "2026-12-29T14:41:19Z",
   "contributors_count": 8,
   "open_issues_count": 113,
   "release_cadence_days": 36,
@@ -160,5 +160,5 @@
     "date": "2026-03-17T04:25:41Z",
     "url": "https://github.com/memovai/mimiclaw/releases/tag/v0.1.1"
   },
-  "last_updated": "2026-12-29T05:07:04.544Z"
+  "last_updated": "2026-12-29T19:30:40.207Z"
 }
