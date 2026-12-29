@@ -172,11 +172,11 @@
         "strength": "weak"
       }
     ],
-    "default_model_last_touched": "2026-12-03T18:53:41Z",
+    "default_model_last_touched": "2026-12-29T09:00:17Z",
     "default_model_released_at": null,
     "default_model_date_source": null,
     "files_examined": 95,
-    "detected_at": "2026-12-27T11:02:51.342Z",
+    "detected_at": "2026-12-29T11:59:14.204Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
