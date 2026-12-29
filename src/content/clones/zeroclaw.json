@@ -52,9 +52,9 @@
   "multi_user": null,
   "plugin_ecosystem": "emerging",
   "license_type": "Apache-2.0",
-  "last_commit_at": "2026-12-27T10:44:19Z",
+  "last_commit_at": "2026-12-29T01:17:03Z",
   "contributors_count": 585,
-  "open_issues_count": 1084,
+  "open_issues_count": 1098,
   "release_cadence_days": 21,
   "operational_risk": "medium",
   "model_support": {
@@ -260,5 +260,5 @@
     "date": "2026-12-13T19:39:31Z",
     "url": "https://github.com/zeroclaw-labs/zeroclaw/releases/tag/v0.9.1"
   },
-  "last_updated": "2026-12-28T21:54:11.606Z"
+  "last_updated": "2026-12-29T05:07:28.267Z"
 }
