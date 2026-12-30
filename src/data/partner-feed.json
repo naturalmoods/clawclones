@@ -6,8 +6,8 @@
   },
   "ecosystem": {
     "total_clones": 50,
-    "total_stars": 1122714,
-    "total_stars_formatted": "1122.7k",
+    "total_stars": 1123346,
+    "total_stars_formatted": "1123.3k",
     "most_active_language": "Python",
     "language_breakdown": {
       "TypeScript": 11,
@@ -25,15 +25,15 @@
     "avg_sentiment": 55,
     "top_clone": {
       "name": "OpenClaw",
-      "stars": 397064,
+      "stars": 397124,
       "language": "TypeScript",
       "url": "https://clawclones.com/clones/openclaw/openclaw"
     }
   },
   "trending": {
     "name": "Hermes Agent",
-    "stars": 277616,
-    "stars_growth_7d": 1908,
+    "stars": 278067,
+    "stars_growth_7d": 2359,
     "language": "Python",
     "sentiment": 78,
     "vibe_summary": "A self-improving personal AI agent from Nous Research with a built-in learning loop that creates and refines skills from experience. It runs anywhere from a $5 VPS to serverless, with a polished TUI and multi-platform messaging gateway.",
@@ -48,16 +48,16 @@
     "url": "https://clawclones.com/compare/openclaw-vs-titanclaw"
   },
   "updated_at": "2026-12-30T23:59:59.999Z",
-  "generated_at": "2026-12-30T03:57:44.783Z",
+  "generated_at": "2026-12-30T18:57:16.239Z",
   "freshness": {
     "updated_at": "2026-12-30T23:59:59.999Z",
-    "generated_at": "2026-12-30T03:57:44.783Z",
+    "generated_at": "2026-12-30T18:57:16.239Z",
     "source_age_hours": 0,
     "stale_threshold_hours": 336,
     "is_stale": false,
     "sources": {
       "clones": {
-        "updated_at": "2026-12-30T03:57:44.252Z",
+        "updated_at": "2026-12-30T18:57:15.885Z",
         "age_hours": 0
       },
       "history": {

@@ -49,9 +49,9 @@
   "multi_user": null,
   "plugin_ecosystem": "emerging",
   "license_type": "Apache-2.0",
-  "last_commit_at": "2026-12-05T04:47:04Z",
+  "last_commit_at": "2026-12-30T18:51:49Z",
   "contributors_count": 5,
-  "open_issues_count": 23,
+  "open_issues_count": 19,
   "release_cadence_days": 7,
   "operational_risk": "low",
   "model_support": {
@@ -250,5 +250,5 @@
     "date": "2026-05-01T22:18:48Z",
     "url": "https://github.com/puremachinery/carapace/releases/tag/v0.8.0"
   },
-  "last_updated": "2026-12-30T03:57:31.304Z"
+  "last_updated": "2026-12-30T18:57:02.096Z"
 }
