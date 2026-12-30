@@ -1,750 +1,4 @@
 {
-  "2026-11-30": {
-    "picobot-vs-picoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "moltis-vs-spacebot": {
-      "type": "vs",
-      "visits": 1
-    },
-    "n8nclaw-vs-picoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "moltis": {
-      "type": "clone",
-      "visits": 0
-    },
-    "nanobot-vs-openclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "kafclaw": {
-      "type": "clone",
-      "visits": 0
-    },
-    "hermes-agent-vs-nanoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "brigade-vs-tinyclaw": {
-      "type": "vs",
-      "visits": 0
-    },
-    "opengork": {
-      "type": "clone",
-      "visits": 0
-    },
-    "nullclaw": {
-      "type": "clone",
-      "visits": 2
-    },
-    "esp-claw": {
-      "type": "clone",
-      "visits": 4
-    },
-    "copaw-vs-n8nclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "agent-zero-vs-brigade": {
-      "type": "vs",
-      "visits": 1
-    },
-    "bashobot-vs-picoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "hermes-agent-vs-openclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "zeptoclaw-vs-zeroclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "nullclaw-vs-zclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "javaclaw-vs-zeroclaw": {
-      "type": "vs",
-      "visits": 0
-    },
-    "grip-ai-vs-poco-agent": {
-      "type": "vs",
-      "visits": 1
-    },
-    "astrbot-vs-openclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "lightclaw-vs-moltis": {
-      "type": "vs",
-      "visits": 1
-    },
-    "memubot": {
-      "type": "clone",
-      "visits": 0
-    },
-    "andyclaw": {
-      "type": "clone",
-      "visits": 2
-    },
-    "picobot-vs-spacebot": {
-      "type": "vs",
-      "visits": 1
-    },
-    "openfang-vs-zeptoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "bashobot-vs-nullclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "microclaw": {
-      "type": "clone",
-      "visits": 0
-    },
-    "aionui-vs-lobsterai": {
-      "type": "vs",
-      "visits": 0
-    },
-    "nullclaw-vs-picoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "n8nclaw-vs-tinyclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "moltis-vs-zeptoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "hermes-agent-vs-lobsterai": {
-      "type": "vs",
-      "visits": 1
-    },
-    "microclaw-vs-moltis": {
-      "type": "vs",
-      "visits": 1
-    },
-    "astrbot-vs-copaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "andyclaw-vs-nullclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "astrbot-vs-tinyclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "loongclaw-vs-spacebot": {
-      "type": "vs",
-      "visits": 0
-    },
-    "lightclaw-vs-nanobot": {
-      "type": "vs",
-      "visits": 1
-    },
-    "thepopebot": {
-      "type": "clone",
-      "visits": 1
-    },
-    "copaw-vs-nanobot": {
-      "type": "vs",
-      "visits": 1
-    },
-    "andyclaw-vs-lightclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "nullclaw-vs-zeroclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "carapace": {
-      "type": "clone",
-      "visits": 1
-    },
-    "ironclaw-vs-spacebot": {
-      "type": "vs",
-      "visits": 0
-    },
-    "/analysis": {
-      "type": "page",
-      "visits": 3
-    },
-    "copaw-vs-grip-ai": {
-      "type": "vs",
-      "visits": 1
-    },
-    "picoclaw": {
-      "type": "clone",
-      "visits": 2
-    },
-    "lightclaw-vs-mimiclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "kafclaw-vs-picobot": {
-      "type": "vs",
-      "visits": 1
-    },
-    "agent-zero-vs-freeclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "lobsterai-vs-memubot": {
-      "type": "vs",
-      "visits": 1
-    },
-    "ironclaw": {
-      "type": "clone",
-      "visits": 3
-    },
-    "agent-zero": {
-      "type": "clone",
-      "visits": 2
-    },
-    "loongclaw-vs-picobot": {
-      "type": "vs",
-      "visits": 1
-    },
-    "nullclaw-vs-openclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "lightclaw": {
-      "type": "clone",
-      "visits": 2
-    },
-    "openfang-vs-spacebot": {
-      "type": "vs",
-      "visits": 2
-    },
-    "andyclaw-vs-moltis": {
-      "type": "vs",
-      "visits": 2
-    },
-    "grip-ai": {
-      "type": "clone",
-      "visits": 3
-    },
-    "nanobot-vs-picobot": {
-      "type": "vs",
-      "visits": 1
-    },
-    "titanclaw-vs-zeroclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "memubot-vs-smallclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "droidclaw": {
-      "type": "clone",
-      "visits": 2
-    },
-    "astrbot-vs-poco-agent": {
-      "type": "vs",
-      "visits": 1
-    },
-    "mimiclaw": {
-      "type": "clone",
-      "visits": 1
-    },
-    "agent-zero-vs-ouroboros": {
-      "type": "vs",
-      "visits": 0
-    },
-    "lettabot-vs-openfang": {
-      "type": "vs",
-      "visits": 0
-    },
-    "nanobot-vs-tinyclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "loongclaw-vs-zeroclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "copaw-vs-poco-agent": {
-      "type": "vs",
-      "visits": 2
-    },
-    "brigade": {
-      "type": "clone",
-      "visits": 5
-    },
-    "openclaw": {
-      "type": "clone",
-      "visits": 0
-    },
-    "picoclaw-vs-zeptoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "/clawverse": {
-      "type": "page",
-      "visits": 4
-    },
-    "cowagent-vs-nanoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "cowagent": {
-      "type": "clone",
-      "visits": 1
-    },
-    "picoclaw-vs-thepopebot": {
-      "type": "vs",
-      "visits": 2
-    },
-    "zclaw": {
-      "type": "clone",
-      "visits": 0
-    },
-    "/compare": {
-      "type": "page",
-      "visits": 3
-    },
-    "metaclaw": {
-      "type": "clone",
-      "visits": 0
-    },
-    "copaw": {
-      "type": "clone",
-      "visits": 3
-    },
-    "bashobot-vs-moltis": {
-      "type": "vs",
-      "visits": 1
-    },
-    "kafclaw-vs-picoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "cowagent-vs-mimiclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "freeclaw-vs-nanobot": {
-      "type": "vs",
-      "visits": 1
-    },
-    "openclaw-vs-ouroboros": {
-      "type": "vs",
-      "visits": 2
-    },
-    "picobot-vs-zeptoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "astrbot-vs-nanobot": {
-      "type": "vs",
-      "visits": 1
-    },
-    "lettabot": {
-      "type": "clone",
-      "visits": 2
-    },
-    "grip-ai-vs-hermes-agent": {
-      "type": "vs",
-      "visits": 1
-    },
-    "hermes-agent-vs-openfang": {
-      "type": "vs",
-      "visits": 1
-    },
-    "carapace-vs-mimiclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "openfang-vs-titanclaw": {
-      "type": "vs",
-      "visits": 2
-    },
-    "n8nclaw": {
-      "type": "clone",
-      "visits": 0
-    },
-    "brigade-vs-copaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "openclaw-vs-palmclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "aionui-vs-zeptoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "copaw-vs-droidclaw": {
-      "type": "vs",
-      "visits": 2
-    },
-    "microclaw-vs-zeroclaw": {
-      "type": "vs",
-      "visits": 2
-    },
-    "grip-ai-vs-nanobot": {
-      "type": "vs",
-      "visits": 1
-    },
-    "spacebot": {
-      "type": "clone",
-      "visits": 0
-    },
-    "ironclaw-vs-lightclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "copaw-vs-ouroboros": {
-      "type": "vs",
-      "visits": 1
-    },
-    "lightclaw-vs-n8nclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "hermes-agent-vs-safeclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "astrbot-vs-ironclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "picobot-vs-zclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "openclaw-vs-tinyclaw": {
-      "type": "vs",
-      "visits": 2
-    },
-    "nanoclaw": {
-      "type": "clone",
-      "visits": 0
-    },
-    "tinyclaw": {
-      "type": "clone",
-      "visits": 2
-    },
-    "aionui-vs-openclaw": {
-      "type": "vs",
-      "visits": 2
-    },
-    "lobsterai": {
-      "type": "clone",
-      "visits": 0
-    },
-    "microclaw-vs-openclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "/about": {
-      "type": "page",
-      "visits": 0
-    },
-    "nanoclaw-vs-openfang": {
-      "type": "vs",
-      "visits": 1
-    },
-    "loongclaw": {
-      "type": "clone",
-      "visits": 2
-    },
-    "safeclaw": {
-      "type": "clone",
-      "visits": 2
-    },
-    "droidclaw-vs-spacebot": {
-      "type": "vs",
-      "visits": 1
-    },
-    "hermes-agent-vs-ironclaw": {
-      "type": "vs",
-      "visits": 2
-    },
-    "mimiclaw-vs-openfang": {
-      "type": "vs",
-      "visits": 0
-    },
-    "aionui-vs-droidclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "nanobot-vs-ouroboros": {
-      "type": "vs",
-      "visits": 1
-    },
-    "nanobot-vs-nanoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "droidclaw-vs-smallclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "hermes-agent": {
-      "type": "clone",
-      "visits": 2
-    },
-    "andyclaw-vs-palmclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "microclaw-vs-spacebot": {
-      "type": "vs",
-      "visits": 1
-    },
-    "lobsterai-vs-openfang": {
-      "type": "vs",
-      "visits": 1
-    },
-    "openclaw-vs-picobot": {
-      "type": "vs",
-      "visits": 1
-    },
-    "astrbot-vs-grip-ai": {
-      "type": "vs",
-      "visits": 1
-    },
-    "nanobot-vs-poco-agent": {
-      "type": "vs",
-      "visits": 1
-    },
-    "microclaw-vs-zeptoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "astrbot": {
-      "type": "clone",
-      "visits": 0
-    },
-    "ironclaw-vs-nanoclaw": {
-      "type": "vs",
-      "visits": 0
-    },
-    "openfang": {
-      "type": "clone",
-      "visits": 0
-    },
-    "nanoclaw-vs-ouroboros": {
-      "type": "vs",
-      "visits": 1
-    },
-    "microclaw-vs-openfang": {
-      "type": "vs",
-      "visits": 1
-    },
-    "openclaw-vs-zeroclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "bashobot-vs-lettabot": {
-      "type": "vs",
-      "visits": 1
-    },
-    "astrbot-vs-freeclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "picoclaw-vs-zclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "nanobot": {
-      "type": "clone",
-      "visits": 0
-    },
-    "openfang-vs-smallclaw": {
-      "type": "vs",
-      "visits": 0
-    },
-    "goclaw-vs-kafclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "lightclaw-vs-zeroclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "openclaw-vs-poco-agent": {
-      "type": "vs",
-      "visits": 1
-    },
-    "lettabot-vs-openclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "agent-zero-vs-openfang": {
-      "type": "vs",
-      "visits": 1
-    },
-    "astrbot-vs-n8nclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "titanclaw": {
-      "type": "clone",
-      "visits": 2
-    },
-    "openclaw-vs-zeptoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "hermes-agent-vs-nanobot": {
-      "type": "vs",
-      "visits": 2
-    },
-    "copaw-vs-ironclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "ironclaw-vs-titanclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "freeclaw": {
-      "type": "clone",
-      "visits": 0
-    },
-    "cowagent-vs-nullclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "ouroboros": {
-      "type": "clone",
-      "visits": 0
-    },
-    "carapace-vs-nanobot": {
-      "type": "vs",
-      "visits": 0
-    },
-    "palmclaw": {
-      "type": "clone",
-      "visits": 0
-    },
-    "aionui-vs-tinyclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "goclaw-vs-picobot": {
-      "type": "vs",
-      "visits": 1
-    },
-    "n8nclaw-vs-spacebot": {
-      "type": "vs",
-      "visits": 1
-    },
-    "kafclaw-vs-nanoclaw": {
-      "type": "vs",
-      "visits": 2
-    },
-    "openagent": {
-      "type": "clone",
-      "visits": 0
-    },
-    "aionui-vs-openagent": {
-      "type": "vs",
-      "visits": 1
-    },
-    "microclaw-vs-nullclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "lobsterai-vs-zeroclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "grip-ai-vs-safeclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "memubot-vs-poco-agent": {
-      "type": "vs",
-      "visits": 1
-    },
-    "hermes-agent-vs-n8nclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "carapace-vs-ironclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "goclaw-vs-picoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "nanoclaw-vs-zeroclaw": {
-      "type": "vs",
-      "visits": 3
-    },
-    "clawith": {
-      "type": "clone",
-      "visits": 0
-    },
-    "ironclaw-vs-microclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "kafclaw-vs-openclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "smallclaw": {
-      "type": "clone",
-      "visits": 0
-    },
-    "astrbot-vs-zeroclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "andyclaw-vs-carapace": {
-      "type": "vs",
-      "visits": 1
-    },
-    "copaw-vs-safeclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "aionui-vs-grip-ai": {
-      "type": "vs",
-      "visits": 1
-    },
-    "freeclaw-vs-ironclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "goclaw-vs-poco-agent": {
-      "type": "vs",
-      "visits": 1
-    },
-    "spacebot-vs-zeptoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "carapace-vs-zeptoclaw": {
-      "type": "vs",
-      "visits": 1
-    },
-    "grip-ai-vs-ouroboros": {
-      "type": "vs",
-      "visits": 1
-    }
-  },
   "2026-12-01": {
     "picobot-vs-picoclaw": {
       "type": "vs",
@@ -31863,6 +31117,456 @@
       "visits": 1
     },
     "agent-zero-vs-cowagent": {
+      "type": "vs",
+      "visits": 1
+    }
+  },
+  "2026-12-30": {
+    "openclaw-vs-picoclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "goclaw-vs-smallclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "nanoclaw-vs-picobot": {
+      "type": "vs",
+      "visits": 1
+    },
+    "nanobot-vs-openclaw": {
+      "type": "vs",
+      "visits": 2
+    },
+    "droidclaw-vs-gitclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "kafclaw": {
+      "type": "clone",
+      "visits": 0
+    },
+    "loongclaw-vs-openfang": {
+      "type": "vs",
+      "visits": 1
+    },
+    "memubot-vs-openfang": {
+      "type": "vs",
+      "visits": 0
+    },
+    "metaclaw-vs-titanclaw": {
+      "type": "vs",
+      "visits": 0
+    },
+    "copaw-vs-n8nclaw": {
+      "type": "vs",
+      "visits": 0
+    },
+    "ironclaw-vs-nullclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "lightclaw-vs-openfang": {
+      "type": "vs",
+      "visits": 1
+    },
+    "astrbot-vs-openclaw": {
+      "type": "vs",
+      "visits": 0
+    },
+    "ouroboros-vs-zclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "memubot": {
+      "type": "clone",
+      "visits": 1
+    },
+    "andyclaw": {
+      "type": "clone",
+      "visits": 1
+    },
+    "bashobot-vs-nullclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "gitclaw-vs-moltis": {
+      "type": "vs",
+      "visits": 1
+    },
+    "poco-agent-vs-thepopebot": {
+      "type": "vs",
+      "visits": 0
+    },
+    "thepopebot-vs-tinyclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "droidclaw-vs-smallclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "astrbot-vs-copaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "mimiclaw-vs-nanobot": {
+      "type": "vs",
+      "visits": 1
+    },
+    "carapace-vs-picobot": {
+      "type": "vs",
+      "visits": 3
+    },
+    "openagent-vs-openfang": {
+      "type": "vs",
+      "visits": 1
+    },
+    "lobsterai-vs-openclaw": {
+      "type": "vs",
+      "visits": 0
+    },
+    "droidclaw-vs-thepopebot": {
+      "type": "vs",
+      "visits": 1
+    },
+    "freeclaw-vs-poco-agent": {
+      "type": "vs",
+      "visits": 1
+    },
+    "andyclaw-vs-zeroclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "nullclaw-vs-zeroclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "carapace": {
+      "type": "clone",
+      "visits": 1
+    },
+    "ironclaw-vs-spacebot": {
+      "type": "vs",
+      "visits": 1
+    },
+    "picoclaw": {
+      "type": "clone",
+      "visits": 0
+    },
+    "hermes-agent-vs-nullclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "lobsterai-vs-memubot": {
+      "type": "vs",
+      "visits": 1
+    },
+    "gitclaw-vs-ironclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "nanoclaw-vs-spacebot": {
+      "type": "vs",
+      "visits": 0
+    },
+    "memubot-vs-zeroclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "bashobot-vs-mimiclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "gitclaw-vs-lettabot": {
+      "type": "vs",
+      "visits": 1
+    },
+    "gitclaw-vs-smallclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "bashobot-vs-tinyclaw": {
+      "type": "vs",
+      "visits": 0
+    },
+    "ironclaw": {
+      "type": "clone",
+      "visits": 1
+    },
+    "bashobot-vs-memubot": {
+      "type": "vs",
+      "visits": 1
+    },
+    "loongclaw-vs-zeroclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "cowagent-vs-nanoclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "cowagent": {
+      "type": "clone",
+      "visits": 1
+    },
+    "picoclaw-vs-thepopebot": {
+      "type": "vs",
+      "visits": 0
+    },
+    "zclaw": {
+      "type": "clone",
+      "visits": 0
+    },
+    "/compare": {
+      "type": "page",
+      "visits": 6
+    },
+    "thepopebot-vs-zeptoclaw": {
+      "type": "vs",
+      "visits": 0
+    },
+    "bashobot-vs-zeptoclaw": {
+      "type": "vs",
+      "visits": 0
+    },
+    "metaclaw-vs-zeroclaw": {
+      "type": "vs",
+      "visits": 0
+    },
+    "copaw": {
+      "type": "clone",
+      "visits": 3
+    },
+    "nullclaw": {
+      "type": "clone",
+      "visits": 3
+    },
+    "cowagent-vs-openclaw": {
+      "type": "vs",
+      "visits": 0
+    },
+    "poco-vs-thepopebot": {
+      "type": "vs",
+      "visits": 0
+    },
+    "picobot-vs-zeptoclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "lightclaw-vs-safeclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "grip-ai-vs-ouroboros": {
+      "type": "vs",
+      "visits": 0
+    },
+    "openclaw-vs-nanobot": {
+      "type": "vs",
+      "visits": 0
+    },
+    "nullclaw-vs-openagent": {
+      "type": "vs",
+      "visits": 1
+    },
+    "droidclaw": {
+      "type": "clone",
+      "visits": 1
+    },
+    "n8nclaw": {
+      "type": "clone",
+      "visits": 1
+    },
+    "titanclaw-vs-zclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "smallclaw-vs-zeroclaw": {
+      "type": "vs",
+      "visits": 2
+    },
+    "aionui-vs-zeptoclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "agent-zero-vs-thepopebot": {
+      "type": "vs",
+      "visits": 1
+    },
+    "freeclaw-vs-thepopebot": {
+      "type": "vs",
+      "visits": 0
+    },
+    "gitclaw-vs-memubot": {
+      "type": "vs",
+      "visits": 1
+    },
+    "grip-ai-vs-nanobot": {
+      "type": "vs",
+      "visits": 1
+    },
+    "picobot-vs-thepopebot": {
+      "type": "vs",
+      "visits": 1
+    },
+    "carapace-vs-titanclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "kafclaw-vs-tinyclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "hermes-agent-vs-safeclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "openclaw-vs-tinyclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "andyclaw-vs-tinyclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "copaw-vs-hermes-agent": {
+      "type": "vs",
+      "visits": 1
+    },
+    "moltis-vs-openclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "loongclaw": {
+      "type": "clone",
+      "visits": 1
+    },
+    "cowagent-vs-nanobot": {
+      "type": "vs",
+      "visits": 1
+    },
+    "andyclaw-vs-zeptoclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "freeclaw-vs-zeroclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "carapace-vs-thepopebot": {
+      "type": "vs",
+      "visits": 1
+    },
+    "hermes-agent": {
+      "type": "clone",
+      "visits": 1
+    },
+    "brigade-vs-openclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "metaclaw-vs-openclaw": {
+      "type": "vs",
+      "visits": 0
+    },
+    "hermes-agent-vs-mimiclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "memubot-vs-nanoclaw": {
+      "type": "vs",
+      "visits": 2
+    },
+    "astrbot-vs-grip-ai": {
+      "type": "vs",
+      "visits": 1
+    },
+    "copaw-vs-memubot": {
+      "type": "vs",
+      "visits": 1
+    },
+    "agent-zero-vs-andyclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "moltis-vs-nanobot": {
+      "type": "vs",
+      "visits": 0
+    },
+    "astrbot": {
+      "type": "clone",
+      "visits": 0
+    },
+    "gitclaw-vs-openfang": {
+      "type": "vs",
+      "visits": 1
+    },
+    "openclaw-vs-titanclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "openfang": {
+      "type": "clone",
+      "visits": 2
+    },
+    "nanobot-vs-openfang": {
+      "type": "vs",
+      "visits": 0
+    },
+    "copaw-vs-nanoclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "microclaw-vs-openfang": {
+      "type": "vs",
+      "visits": 1
+    },
+    "picoclaw-vs-zclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "grip-ai": {
+      "type": "clone",
+      "visits": 1
+    },
+    "lightclaw-vs-poco-agent": {
+      "type": "vs",
+      "visits": 0
+    },
+    "astrbot-vs-carapace": {
+      "type": "vs",
+      "visits": 1
+    },
+    "agent-zero-vs-picoclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "lettabot-vs-tinyclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "droidclaw-vs-hermes-agent": {
+      "type": "vs",
+      "visits": 0
+    },
+    "nanoclaw-vs-safeclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "loongclaw-vs-moltis": {
+      "type": "vs",
+      "visits": 0
+    },
+    "bashobot-vs-lightclaw": {
+      "type": "vs",
+      "visits": 0
+    },
+    "droidclaw-vs-openclaw": {
+      "type": "vs",
+      "visits": 1
+    },
+    "openfang-vs-poco-agent": {
       "type": "vs",
       "visits": 1
     }
