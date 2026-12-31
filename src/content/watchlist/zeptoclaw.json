@@ -3,7 +3,7 @@
   "name": "Zeptoclaw",
   "language": "Zig",
   "vibe_summary": "The world's tiniest AI agent computer. Zig-powered, NVIDIA NIM-native. Built for Barvis 🦀⚡Baala's Jarvis",
-  "health_status": "healthy",
+  "health_status": "warning",
   "github_stars": 2,
   "metrics": {
     "boot_time_ms": 0,
@@ -47,7 +47,7 @@
   "evidence_confidence": 20,
   "content_ops": {
     "last_generated_at": "2026-03-13T04:57:29.373Z",
-    "last_reviewed_at": "2026-12-30T13:19:02.860Z",
+    "last_reviewed_at": "2026-12-31T13:38:08.089Z",
     "refresh_mode": "refresh",
     "source_window": "GitHub metadata, README, recent commits, latest release, Reddit, Brave search; watchlist mode without full AI rewrite",
     "change_reason": "Watchlist refresh using lightweight repository signals.",
@@ -59,7 +59,7 @@
     "date": "2026-10-30T23:05:11Z",
     "url": "https://github.com/bkataru/zeptoclaw/releases/tag/v0.9.2"
   },
-  "last_updated": "2026-12-30T13:19:02.860Z",
+  "last_updated": "2026-12-31T13:38:08.089Z",
   "watchlist_added": "2026-03-09T00:10:49.059Z",
   "promotion_status": "observing"
 }
