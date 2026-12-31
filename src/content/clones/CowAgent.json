@@ -89,13 +89,13 @@
     "evidence": [
       {
         "kind": "env_key",
-        "value": "ANTHROPIC_API_KEY",
-        "path": "agent/external/spec.py",
+        "value": "CLAUDE_API_KEY",
+        "path": "agent/tools/env_config/config_sync.py",
         "strength": "strong"
       },
       {
         "kind": "env_key",
-        "value": "ANTHROPIC_BASE_URL",
+        "value": "ANTHROPIC_API_KEY",
         "path": "agent/external/spec.py",
         "strength": "strong"
       },
@@ -175,8 +175,8 @@
     "default_model_last_touched": "2026-12-29T09:00:17Z",
     "default_model_released_at": null,
     "default_model_date_source": null,
-    "files_examined": 95,
-    "detected_at": "2026-12-29T11:59:14.204Z",
+    "files_examined": 96,
+    "detected_at": "2026-12-31T11:48:58.545Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [

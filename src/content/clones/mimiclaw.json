@@ -55,31 +55,15 @@
   "model_support": {
     "providers": [
       "anthropic",
-      "google",
-      "openai",
       "openai-compatible"
     ],
-    "provider_count": 3,
+    "provider_count": 1,
     "local_capable": false,
     "aggregator_capable": false,
     "byo_endpoint": true,
     "provider_lock": null,
-    "default_model": {
-      "model": "claude-opus-4-5",
-      "provider": "anthropic",
-      "path": "main/mimi_config.h",
-      "line": "#define MIMI_LLM_DEFAULT_MODEL       \"claude-opus-4-5\"",
-      "strength": "strong"
-    },
-    "default_models": [
-      {
-        "model": "claude-opus-4-5",
-        "provider": "anthropic",
-        "path": "main/mimi_config.h",
-        "line": "#define MIMI_LLM_DEFAULT_MODEL       \"claude-opus-4-5\"",
-        "strength": "strong"
-      }
-    ],
+    "default_model": null,
+    "default_models": [],
     "default_model_ambiguous": false,
     "evidence": [
       {
@@ -89,47 +73,17 @@
         "strength": "strong"
       },
       {
-        "kind": "endpoint",
-        "value": "api.anthropic.com",
-        "path": "main/mimi_config.h",
-        "strength": "strong"
-      },
-      {
-        "kind": "endpoint",
-        "value": "generativelanguage.googleapis.com",
-        "path": "main/mimi_config.h",
-        "strength": "strong"
-      },
-      {
-        "kind": "endpoint",
-        "value": "api.openai.com",
-        "path": "main/llm/llm_proxy.c",
-        "strength": "strong"
-      },
-      {
-        "kind": "endpoint",
-        "value": "api.openai.com",
-        "path": "main/mimi_config.h",
-        "strength": "strong"
-      },
-      {
         "kind": "prose",
         "value": "openai-compatible",
         "path": "main/llm/llm_proxy.c",
-        "strength": "strong"
-      },
-      {
-        "kind": "prose",
-        "value": "openai-compatible",
-        "path": "main/mimi_config.h",
         "strength": "strong"
       }
     ],
-    "default_model_last_touched": "2026-12-04T13:53:49Z",
-    "default_model_released_at": "2025-11-24",
-    "default_model_date_source": "catalogue",
-    "files_examined": 57,
-    "detected_at": "2026-12-29T11:52:15.015Z",
+    "default_model_last_touched": null,
+    "default_model_released_at": null,
+    "default_model_date_source": null,
+    "files_examined": 18,
+    "detected_at": "2026-12-31T11:45:44.186Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
