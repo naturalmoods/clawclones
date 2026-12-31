@@ -4,7 +4,7 @@
   "language": "C",
   "vibe_summary": "Espressif's official C reimplementation of the OpenClaw concept, bringing agent runtimes onto $5 ESP32 chips. It pairs IM chat with dynamic Lua scripting so non-programmers can define device behavior with millisecond local response.",
   "health_status": "healthy",
-  "github_stars": 2497,
+  "github_stars": 2512,
   "metrics": {
     "boot_time_ms": 8,
     "memory_mb": 1.5,
@@ -133,5 +133,5 @@
     "date": "2026-12-22T03:56:04Z",
     "url": "https://github.com/espressif/esp-claw/releases/tag/v0.2.0"
   },
-  "last_updated": "2026-12-31T04:04:44.283Z"
+  "last_updated": "2026-12-31T19:23:19.437Z"
 }
