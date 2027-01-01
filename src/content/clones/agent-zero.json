@@ -4,7 +4,7 @@
   "language": "Python",
   "vibe_summary": "Agent Zero gives your agent a full Dockerized Linux desktop with GUI apps, browser DOM annotation, and live document coworking. It's a mature, heavily-starred open agent framework with a strong plugin hub and active security hardening.",
   "health_status": "healthy",
-  "github_stars": 20258,
+  "github_stars": 20257,
   "metrics": {
     "boot_time_ms": 250,
     "memory_mb": 90,
@@ -212,5 +212,5 @@
     "date": "2026-12-31T15:32:19Z",
     "url": "https://github.com/agent0ai/agent-zero/releases/tag/v3.0"
   },
-  "last_updated": "2026-12-31T19:23:15.147Z"
+  "last_updated": "2027-01-01T04:22:13.938Z"
 }
