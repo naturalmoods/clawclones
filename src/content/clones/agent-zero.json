@@ -59,14 +59,13 @@
   "operational_risk": "medium",
   "model_support": {
     "providers": [
-      "anthropic",
       "google",
       "litellm",
       "openai",
       "openai-compatible",
       "xai"
     ],
-    "provider_count": 4,
+    "provider_count": 3,
     "local_capable": false,
     "aggregator_capable": true,
     "byo_endpoint": true,
@@ -87,13 +86,6 @@
         "strength": "strong"
       },
       {
-        "model": "grok-4.3",
-        "provider": "xai",
-        "path": "plugins/_oauth/helpers/providers/xai_grok.py",
-        "line": "default_model=\"grok-4.3\",",
-        "strength": "strong"
-      },
-      {
         "model": "gemini-3.5-flash",
         "provider": "google",
         "path": "plugins/_oauth/helpers/providers/gemini_api.py",
@@ -104,27 +96,15 @@
     "default_model_ambiguous": true,
     "evidence": [
       {
-        "kind": "adapter_file",
-        "value": "claude.py",
-        "path": "plugins/_orchestrator/helpers/adapters/claude.py",
+        "kind": "endpoint",
+        "value": "generativelanguage.googleapis.com",
+        "path": "plugins/_oauth/helpers/config.py",
         "strength": "strong"
       },
       {
-        "kind": "env_key",
-        "value": "ANTHROPIC_API_KEY",
-        "path": "plugins/_orchestrator/helpers/adapters/claude.py",
-        "strength": "strong"
-      },
-      {
-        "kind": "adapter_file",
-        "value": "gemini.py",
-        "path": "plugins/_orchestrator/helpers/adapters/gemini.py",
-        "strength": "strong"
-      },
-      {
-        "kind": "env_key",
-        "value": "GEMINI_API_KEY",
-        "path": "plugins/_orchestrator/helpers/adapters/gemini.py",
+        "kind": "endpoint",
+        "value": "generativelanguage.googleapis.com",
+        "path": "plugins/_oauth/helpers/providers/gemini_api.py",
         "strength": "strong"
       },
       {
@@ -164,23 +144,17 @@
         "strength": "strong"
       },
       {
-        "kind": "adapter_file",
-        "value": "grok.py",
-        "path": "plugins/_orchestrator/helpers/adapters/grok.py",
-        "strength": "strong"
-      },
-      {
-        "kind": "env_key",
-        "value": "XAI_API_KEY",
-        "path": "plugins/_orchestrator/helpers/adapters/grok.py",
+        "kind": "endpoint",
+        "value": "api.x.ai",
+        "path": "plugins/_oauth/helpers/providers/xai_grok.py",
         "strength": "strong"
       }
     ],
-    "default_model_last_touched": "2026-10-31T21:15:31Z",
+    "default_model_last_touched": "2026-12-31T14:52:19Z",
     "default_model_released_at": "2026-10-26",
     "default_model_date_source": "catalogue",
-    "files_examined": 75,
-    "detected_at": "2026-12-31T11:44:26.378Z",
+    "files_examined": 81,
+    "detected_at": "2027-01-01T11:58:02.820Z",
     "detection_version": "1"
   },
   "openclaw_advantages": [
