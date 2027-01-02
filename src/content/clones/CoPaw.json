@@ -4,7 +4,7 @@
   "language": "TypeScript",
   "vibe_summary": "A personal AI assistant from the AgentScope team focused on easy self-hosting and multi-chat-app support. Recently rebranded to QwenPaw and in an active beta stabilization cycle with frequent fixes.",
   "health_status": "healthy",
-  "github_stars": 38864,
+  "github_stars": 38867,
   "metrics": {
     "boot_time_ms": 200,
     "memory_mb": 80,
@@ -209,5 +209,5 @@
     "date": "2026-12-25T05:00:05Z",
     "url": "https://github.com/agentscope-ai/QwenPaw/releases/tag/v2.3.1.post1"
   },
-  "last_updated": "2027-01-01T19:19:57.338Z"
+  "last_updated": "2027-01-02T03:53:32.072Z"
 }
